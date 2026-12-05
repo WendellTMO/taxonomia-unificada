@@ -3,7 +3,7 @@
 Uso, na pasta do pacote:
     python3 reproduzir.py
 No Windows: py reproduzir.py
-Precisa apenas do Python 3, sem instalar nada.
+Requisito: Python 3.9 ou mais recente, sem pacotes externos.
 """
 import csv
 import os
@@ -20,7 +20,7 @@ SCRIPTS = [
 ]
 
 
-def rodar(script):
+def executar(script):
     # UTF-8 forçado para os acentos não quebrarem a saída no Windows.
     ambiente = dict(os.environ, PYTHONIOENCODING="utf-8")
     resultado = subprocess.run(
@@ -41,8 +41,8 @@ def contar_linhas(caminho):
 def main():
     saidas = ""
     for script, descricao, arquivo_saida in SCRIPTS:
-        print(f"Rodando {script} ({descricao})")
-        saida = rodar(script)
+        print(f"Executando {script} ({descricao})")
+        saida = executar(script)
         saidas += saida
         if arquivo_saida:
             with open(os.path.join(PASTA, arquivo_saida), "w", encoding="utf-8") as arquivo:

@@ -3,9 +3,9 @@
 Revisão sistemática "Rumo a uma Taxonomia Unificada de Defeitos em Infraestrutura como Código".
 Este pacote refaz as análises do artigo e mostra de onde vem cada número.
 
-## Rodar
+## Execução
 
-Precisa apenas do Python 3, sem instalar nada. Na pasta do pacote:
+Requisito: Python 3.9 ou mais recente. Os scripts usam apenas a biblioteca padrão do Python, por isso não há pacotes a instalar. Na pasta do pacote:
 
 ```bash
 python3 reproduzir.py
@@ -14,18 +14,18 @@ python3 reproduzir.py
 No Windows, use `py reproduzir.py`. O comando refaz a síntese, as análises de sensibilidade e os dados das figuras.
 No fim, ele confere sete números do artigo e escreve "Tudo confere com o artigo".
 
-Com Docker, sem Python instalado:
+Também é possível executar com Docker, sem Python instalado:
 
 ```bash
 docker build -t taxonomia .
 docker run --rm taxonomia
 ```
 
-A imagem fixa o Python 3.14.4 por digest, então o ambiente é o mesmo em qualquer máquina.
+A imagem fixa o Python 3.14.4 por digest, por isso o ambiente é o mesmo em qualquer máquina.
 
-## Olhar
+## Correspondência com o artigo
 
-Os arquivos `.csv` abrem em qualquer planilha. Os `.md` abrem em qualquer editor de texto ou direto no navegador do GitHub.
+Os arquivos `.csv` abrem em qualquer editor de planilhas. Os arquivos `.md` abrem em qualquer editor de texto ou diretamente no GitHub.
 
 | No artigo | Arquivo |
 | --- | --- |
@@ -47,11 +47,13 @@ Os arquivos `.csv` abrem em qualquer planilha. Os `.md` abrem em qualquer editor
 
 Os estudos aparecem nas planilhas pelos identificadores C01 a C20. A tabela no início de `referencias.md` liga cada identificador ao estudo e ao seu DOI.
 
-## Refazer a coleta (opcional)
+## Repetição da coleta (opcional)
 
-- O snowballing pode ser refeito com `python3 snowballing/snowballing_openalex.py`, seguido de `python3 snowballing/triagem_snowballing.py`. O OpenAlex muda com o tempo, então uma coleta nova pode trazer registros diferentes. As respostas usadas na revisão, coletadas em 20/11/2026, estão em `snowballing/brutos/`.
+Esta etapa precisa de acesso à internet.
+
+- O snowballing pode ser refeito com `python3 snowballing/snowballing_openalex.py`, seguido de `python3 snowballing/triagem_snowballing.py`. Como o OpenAlex é atualizado continuamente, uma coleta nova pode trazer registros diferentes. As respostas usadas na revisão, coletadas em 20/11/2026, estão em `snowballing/brutos/`.
 - A planilha do Scopus pode ser refeita com uma exportação nova, com a coluna Abstract, e `python3 selecao/montar_planilha.py <exportacao.csv>`. A string de busca está em `selecao/busca-scopus.md`.
-- As buscas no IEEE Xplore e na ACM estão descritas em `selecao/busca-complementar.md`, com o nome de cada arquivo a salvar antes de rodar `python3 selecao/busca_complementar.py`.
+- As buscas no IEEE Xplore e na ACM estão descritas em `selecao/busca-complementar.md`, com o nome de cada arquivo a salvar antes de executar `python3 selecao/busca_complementar.py`.
 
 ## Decisões e apoio de LLM
 
@@ -59,7 +61,7 @@ Os estudos aparecem nas planilhas pelos identificadores C01 a C20. A tabela no i
 - As colunas que começam com `decisao` e a coluna `justificativa` trazem a decisão do pesquisador.
 - Nenhum registro existente apenas no arXiv entrou no corpus. A verificação está em `snowballing/arxiv-verificacao.csv`.
 
-## O que não está aqui
+## Itens não incluídos
 
 - Os PDFs dos estudos e as exportações do Scopus, do IEEE Xplore e da ACM, com seus resumos, que têm direitos das editoras. Cada estudo tem DOI em `referencias.md`.
 
