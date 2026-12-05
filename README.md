@@ -14,6 +14,15 @@ python3 reproduzir.py
 No Windows, use `py reproduzir.py`. O comando refaz a síntese, as análises de sensibilidade e os dados das figuras.
 No fim, ele confere sete números do artigo e escreve "Tudo confere com o artigo".
 
+Com Docker, sem Python instalado:
+
+```bash
+docker build -t taxonomia .
+docker run --rm taxonomia
+```
+
+A imagem fixa o Python 3.14.4 por digest, então o ambiente é o mesmo em qualquer máquina.
+
 ## Olhar
 
 Os arquivos `.csv` abrem em qualquer planilha. Os `.md` abrem em qualquer editor de texto ou direto no navegador do GitHub.
