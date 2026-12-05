@@ -1,0 +1,167 @@
+estudo_id,categoria_origem,eixo,categoria_unificada,subcategoria_unificada,correspondencia,nota
+S009,Wrong Autoscale Trigger,Tipo de defeito,Service,Scheduling and Scaling,Mais restrita,
+S009,Race Condition,Tipo de defeito,Resilience and Error Handling,,Parcial,Concorrência
+S009,Unverifiable Certificate,Tipo de defeito,Security,Secrets and Sensitive Data,Mais restrita,Rotação de certificado
+S009,Bug,Outra dimensão,,,,Genérica: bug em qualquer código
+S009,Human Mistake,Tipo de defeito,Configuration Data,Resource Arguments,Parcial,B4
+S009,Human Mistake,Tipo de defeito,Service,Resource Allocation,Parcial,B4: 10 dos 33 são dimensionamento
+S009,Unmanaged Upgrade,Tipo de defeito,Compatibility and Versioning,,Equivalente,
+S009,Overload,Tipo de defeito,Service,Resource Allocation,Parcial,
+S009,Low-Level Issues,Outra dimensão,,,,Hardware; fora de IaC
+S009,Failing Application,Outra dimensão,,,,Defeito da aplicação; fora de IaC
+S009,Timing Failure,Efeito,,,,Falha de gravidade 1
+S009,Less Resources,Efeito,,,,Falha de gravidade 2
+S009,More Resources,Efeito,,,,Falha de gravidade 3
+S009,Service Network,Efeito,,,,Falha de gravidade 4
+S009,Stall,Efeito,,,,Falha de gravidade 5
+S009,Cluster Outage,Efeito,,,,Falha de gravidade 6
+S014,Illegal Format,Tipo de defeito,Configuration Data,Resource Arguments,Mais restrita,
+S014,Illegal Value,Tipo de defeito,Configuration Data,Resource Arguments,Mais restrita,
+S014,Illegal Existence,Tipo de defeito,Configuration Data,Resource Arguments,Mais restrita,
+S014,Legal Value,Tipo de defeito,Configuration Data,Resource Arguments,Parcial,Inclui valores inseguros
+S014,Legal Existence,Tipo de defeito,Tool and API Misuse,,Parcial,Parâmetro alternativo mal escolhido
+S014,Module Misuse,Tipo de defeito,Tool and API Misuse,,Equivalente,
+S014,Module Dependency Violation,Tipo de defeito,Dependency,Missing or Wrong Artifact,Mais restrita,
+S085,Access and Privileges,Tipo de defeito,Security,Access Control and Privileges,Equivalente,
+S085,Resource Management and Probes,Tipo de defeito,Service,Resource Allocation,Mais ampla,Também cobre Health Probes
+S085,Encryption and Permission Management,Tipo de defeito,Security,Secrets and Sensitive Data,Parcial,
+S085,Image and Network Security,Tipo de defeito,Security,Insecure Communication,Parcial,Também cobre origem de imagem
+S085,Filesystem Configuration,Tipo de defeito,Security,Access Control and Privileges,Parcial,Acesso ao sistema de arquivos
+S134,Reconciliation Bug,Tipo de defeito,Idempotency,Reconciliation Logic,Equivalente,
+S134,Major,Efeito,,,,Gravidade
+S134,Minor,Efeito,,,,Gravidade
+S134,Critical,Efeito,,,,Gravidade
+S134,Special Interest Group (9 grupos),Outra dimensão,,,,Componente do Kubernetes
+W4402442668,Incorrect access control configuration,Tipo de defeito,Security,Access Control and Privileges,Mais restrita,
+W4402442668,Incorrect CRD,Tipo de defeito,Tool and API Misuse,,Parcial,Especificação de Custom Resource
+W4402442668,Incorrect state observation and analysis,Tipo de defeito,Idempotency,State Inference,Equivalente,
+W4402442668,Incorrect reconciliation,Tipo de defeito,Idempotency,Reconciliation Logic,Equivalente,
+W4402442668,Operator outage,Efeito,,,,Impacto
+W4402442668,Operator malfunction,Efeito,,,,Impacto
+W4402442668,Explicit system errors,Efeito,,,,Impacto
+W4402442668,Unstable state,Efeito,,,,Impacto silencioso
+W4402442668,Undesired state,Efeito,,,,Impacto silencioso
+W4415035879,Attribute & Parameter,Tipo de defeito,Configuration Data,Resource Arguments,Equivalente,
+W4415035879,Module,Tipo de defeito,Tool and API Misuse,,Equivalente,
+W4415035879,Variable,Tipo de defeito,Referencing,,Parcial,Variável indefinida ou mal usada
+W4415035879,Host,Tipo de defeito,Idempotency,Inventory,Mais restrita,
+W4415035879,Path,Tipo de defeito,Referencing,,Mais restrita,
+W4415035879,Template,Tipo de defeito,Templating,,Equivalente,
+W4415035879,Logic & Compliance,Tipo de defeito,Intent Misalignment,,Parcial,Inclui lógica errada
+W4415035879,Output Format,Tipo de defeito,Intent Misalignment,,Mais restrita,
+W4415035879,Syntax,Tipo de defeito,Syntax,,Equivalente,
+W4412129645,Resource,Tipo de defeito,Service,Resource Allocation,Equivalente,
+W4412129645,Probe,Tipo de defeito,Service,Health Probes,Equivalente,
+W4412129645,Security,Tipo de defeito,Security,Access Control and Privileges,Mais restrita,securityContext e permissões
+W4412129645,Elasticity,Tipo de defeito,Service,Scheduling and Scaling; Panic,Equivalente,"R1: o estudo trata de defeitos latentes que só aparecem em tempo de execução, como no autoescalonamento"
+C01,Conditional,Tipo de defeito,Conditional,,Equivalente,Base
+C01,Configuration Data,Tipo de defeito,Configuration Data,Storage; File System; Network; Credential; Cache,Equivalente,Base; as cinco subcategorias vêm do próprio artigo
+C01,Dependency,Tipo de defeito,Dependency,Missing or Wrong Artifact; Ordering,Equivalente,Base
+C01,Documentation,Tipo de defeito,Documentation,,Equivalente,Base
+C01,Idempotency,Tipo de defeito,Idempotency,Non-idempotence,Equivalente,Base
+C01,Security,Tipo de defeito,Security,Access Control and Privileges; Secrets and Sensitive Data; Insecure Communication,Equivalente,Base
+C01,Service,Tipo de defeito,Service,Resource Allocation; Health Probes; Scheduling and Scaling,Equivalente,Base
+C01,Syntax,Tipo de defeito,Syntax,,Equivalente,Base
+C02,Conditional,Tipo de defeito,Conditional,,Equivalente,Nome original: Logic.
+C02,Configuration Data,Tipo de defeito,Configuration Data,Storage; File System; Network; Credential; Cache,Parcial,"Nome original: Configuration. Mesmas cinco subcategorias do Gang of Eight. R3: inclui erros de concorrência, que na síntese ficam em Resilience and Error Handling"
+C02,Dependency,Tipo de defeito,Dependency,Missing or Wrong Artifact; Ordering,Equivalente,
+C02,Documentation,Tipo de defeito,Documentation,,Equivalente,
+C02,Idempotency,Tipo de defeito,Idempotency,Non-idempotence,Equivalente,
+C02,Security,Tipo de defeito,Security,Access Control and Privileges; Secrets and Sensitive Data; Insecure Communication,Equivalente,
+C02,Service,Tipo de defeito,Service,Resource Allocation; Panic,Equivalente,"Nome original: Cloud. Subcategorias do estudo: Resource e Panic (R1: Panic mantida, com segundo apoio no KubeChecker)"
+C02,Syntax,Tipo de defeito,Syntax,,Equivalente,
+C03,Conditional,Tipo de defeito,Conditional,,Equivalente,
+C03,Container Provisioning,Tipo de defeito,Configuration Data,Operating System and Software,Parcial,B6: 43 de 52 são argumentos de linha de comando
+C03,Container Provisioning,Tipo de defeito,Service,Resource Allocation,Parcial,B6: 9 de 52 são recursos
+C03,Custom Resource,Tipo de defeito,Tool and API Misuse,,Parcial,
+C03,Data Fields,Tipo de defeito,Configuration Data,Resource Arguments,Parcial,B5
+C03,Data Fields,Tipo de defeito,Syntax,,Parcial,B5: 35 de 87 são sintaxe
+C03,Entity Referencing,Tipo de defeito,Referencing,,Nova,Categoria mais frequente do estudo
+C03,Incorrect Helming,Tipo de defeito,Tool and API Misuse,,Mais restrita,
+C03,Namespaces,Tipo de defeito,Referencing,,Mais restrita,
+C03,Orphanism,Tipo de defeito,Service,Resource Allocation,Parcial,Ciclo de vida de recurso
+C03,Pod Scheduling,Tipo de defeito,Service,Scheduling and Scaling,Equivalente,
+C03,Probing,Tipo de defeito,Service,Health Probes,Equivalente,
+C03,Property Annotation,Tipo de defeito,Configuration Data,Resource Arguments,Parcial,
+C03,Security,Tipo de defeito,Security,Access Control and Privileges; Secrets and Sensitive Data,Equivalente,"Subcategorias do estudo: access control, sensitive data, privileged ports e security context"
+C03,Unsatisfied Dependency,Tipo de defeito,Dependency,Missing or Wrong Artifact,Equivalente,
+C03,Version Incompatibility,Tipo de defeito,Compatibility and Versioning,,Nova,
+C03,Volume Mounting,Tipo de defeito,Configuration Data,Storage,Mais restrita,
+C04,External Configuration Failure,Efeito,,,,Sintoma
+C04,Misconfiguration,Efeito,,,,Sintoma
+C04,Internal Error (Crash),Efeito,,,,Sintoma
+C04,Idempotency Issue,Efeito,,,,Sintoma
+C04,Misleading Report,Efeito,,,,Sintoma
+C04,Performance Issue,Efeito,,,,Sintoma
+C04,System Interaction,Tipo de defeito,System Interaction,,Nova,
+C04,Compatibility,Tipo de defeito,Compatibility and Versioning,,Equivalente,
+C04,State Handling,Tipo de defeito,Idempotency,State Inference,Equivalente,
+C04,Input Handling,Tipo de defeito,Input Handling,,Nova,Específica do nível ecossistema
+C04,Resilience,Tipo de defeito,Resilience and Error Handling,,Nova,
+C04,API-related,Tipo de defeito,Tool and API Misuse,,Equivalente,
+C04,Template,Tipo de defeito,Templating,,Nova,
+C04,Dependency,Tipo de defeito,Dependency,Ordering,Mais restrita,
+C04,Invalid DSL,Tipo de defeito,Syntax,,Equivalente,
+C04,Hardcoded Values,Tipo de defeito,Configuration Data,Resource Arguments,Mais restrita,B11
+C05,General Maintenance,Outra dimensão,,,,Grupo genérico sem tipo de defeito
+C05,Dependency & Version Management,Tipo de defeito,Compatibility and Versioning,,Parcial,Também cobre dependência
+C05,Typographical & Spelling Errors,Tipo de defeito,Syntax,,Parcial,
+C05,HCL Syntax & Formatting,Tipo de defeito,Syntax,,Equivalente,
+C05,Security & SCA Compliance,Tipo de defeito,Security,Access Control and Privileges; Secrets and Sensitive Data; Insecure Communication,Parcial,D3.1-a: alertas do Checkov sem tipo informado
+C05,Static Analysis & Linter Fixes,Tipo de defeito,Syntax,,Parcial,Estilo e regras de linter
+C06,Auxiliary,Tipo de defeito,Auxiliary,,Nova,Específica do nível reconciliação de estado
+C06,Conditional,Tipo de defeito,Conditional,,Equivalente,
+C06,Idempotence,Tipo de defeito,Idempotency,Non-idempotence,Equivalente,
+C06,Inventory,Tipo de defeito,Idempotency,Inventory,Nova,
+C06,Security,Tipo de defeito,Security,Access Control and Privileges; Secrets and Sensitive Data,Mais ampla,Access control 250 e secret management 188
+C06,Security,Tipo de defeito,Resilience and Error Handling,,Parcial,"D3.2-a: race condition, 38 de 476"
+C06,State Inquiry,Tipo de defeito,Idempotency,State Inference,Nova,
+C06,State Regulation,Tipo de defeito,Idempotency,Reconciliation Logic,Nova,
+C06,Type,Tipo de defeito,Configuration Data,Resource Arguments,Mais restrita,P2-a
+C07,Environment Inference,Tipo de defeito,Dependency,Missing or Wrong Artifact,Parcial,Role e arquivo não encontrados; variável indefinida
+C07,Deprecation,Tipo de defeito,Compatibility and Versioning,,Mais restrita,
+C07,Play Semantics,Tipo de defeito,Tool and API Misuse,,Parcial,
+C07,File Operations,Tipo de defeito,System Interaction,,Mais restrita,
+C08,Syntax,Tipo de defeito,Syntax,,Equivalente,
+C08,Schema,Tipo de defeito,Configuration Data,Resource Arguments,Parcial,B8
+C08,Runtime,Outra dimensão,,,,Estágio de validação sem tipo definido
+C08,Intent,Tipo de defeito,Intent Misalignment,,Nova,
+C08,Factual Incorrectness,Outra dimensão,,,,Causa dentro do LLM
+C08,Incompleteness,Outra dimensão,,,,Causa dentro do LLM
+C08,Contextual Reasoning Failure,Outra dimensão,,,,Causa dentro do LLM
+C08,Structural Deficit,Outra dimensão,,,,Causa dentro do LLM
+C09,Missing Value,Tipo de defeito,Configuration Data,Resource Arguments,Mais restrita,
+C09,Self-defined Property,Tipo de defeito,Configuration Data,Resource Arguments,Parcial,
+C09,Null Substitution,Tipo de defeito,Syntax,,Parcial,Regra de linter
+C09,Unnecessary Whitespace,Tipo de defeito,Syntax,,Mais restrita,Formatação
+C09,Arbitrary Default Value,Tipo de defeito,Configuration Data,Resource Arguments,Mais restrita,
+C10,Absent Resource Limit,Tipo de defeito,Service,Resource Allocation,Mais restrita,Tratada como segurança no estudo original
+C10,Absent securityContext,Tipo de defeito,Security,Access Control and Privileges,Mais restrita,
+C10,Activation of hostIPC,Tipo de defeito,Security,Access Control and Privileges,Mais restrita,
+C10,Activation of hostNetwork,Tipo de defeito,Security,Access Control and Privileges,Mais restrita,
+C10,Activation of hostPID,Tipo de defeito,Security,Access Control and Privileges,Mais restrita,
+C10,Capability Misuse,Tipo de defeito,Security,Access Control and Privileges,Mais restrita,
+C10,Docker Socket Mounting,Tipo de defeito,Security,Access Control and Privileges,Mais restrita,
+C10,Escalated Privileges for Child Container Processes,Tipo de defeito,Security,Access Control and Privileges,Mais restrita,
+C10,Hard-coded Secret,Tipo de defeito,Security,Secrets and Sensitive Data,Mais restrita,
+C10,Insecure HTTP,Tipo de defeito,Security,Insecure Communication,Mais restrita,
+C10,Privileged securityContext,Tipo de defeito,Security,Access Control and Privileges,Mais restrita,
+C11,Configuration,Tipo de defeito,Configuration Data,Network; Operating System and Software; Storage,Equivalente,"Subcategorias do estudo: network, OS, software e storage"
+C11,Dependency,Tipo de defeito,Dependency,Missing or Wrong Artifact,Equivalente,
+C11,Idempotency,Tipo de defeito,Idempotency,Non-idempotence,Equivalente,
+C11,Performance,Tipo de defeito,Performance,,Nova,Específica do nível scripts de teste
+C11,Logging,Tipo de defeito,Logging,,Nova,Específica do nível scripts de teste
+C11,Security,Tipo de defeito,Security,Access Control and Privileges; Insecure Communication,Equivalente,Exemplos do estudo: token padrão e TLS desligado
+C11,Style,Tipo de defeito,Syntax,,Parcial,Estilo
+W7125925649,Missing Validation,Tipo de defeito,Input Handling,,Mais restrita,Campo controlado pelo usuário sem validação no controller
+W7125925649,Missing Validation,Tipo de defeito,Security,Access Control and Privileges,Parcial,Vulnerabilidade leva a escalada de privilégio
+W7125925649,Wrong Validation,Tipo de defeito,Input Handling,,Mais restrita,
+W7125925649,Wrong Validation,Tipo de defeito,Security,Access Control and Privileges,Parcial,
+W7125925649,Vulnerable Field Location and Function,Outra dimensão,,,,Localização do campo no recurso
+W4368408077,Status Conditions,Tipo de defeito,Idempotency,State Inference,Mais restrita,Leitura errada do estado de prontidão
+W4368408077,Kubernetes Interactions,Tipo de defeito,Idempotency,Reconciliation Logic,Parcial,Controllers que se atrapalham na reconciliação
+W4368408077,Configuration,Tipo de defeito,Input Handling,,Parcial,A plataforma trata mal os parâmetros recebidos
+W4368408077,Autoscaling,Tipo de defeito,Service,Scheduling and Scaling,Equivalente,
+W4368408077,Request Routing,Tipo de defeito,Service,Resource Allocation,Parcial,"Balanceamento de carga, exemplo de Service no Gang of Eight"
+W4368408077,Version Semantics,Tipo de defeito,Idempotency,Reconciliation Logic,Parcial,Gestão das revisões e do rollback
+W4368408077,Invocation History,Tipo de defeito,Resilience and Error Handling,,Parcial,Tratamento de falha depende do histórico

@@ -1,0 +1,20 @@
+categoria,Puppet,Chef,Ansible,Terraform,PL-IaC,CloudFormation,Kubernetes
+Conditional,1,0,1,1,1,0,1
+Configuration Data,2,1,5,2,1,1,2
+Dependency,2,1,4,1,1,0,1
+Documentation,1,0,0,1,1,0,0
+Idempotency,2,1,4,1,1,0,3
+Security,1,0,2,2,1,0,7
+Service,1,0,0,1,1,0,6
+Syntax,2,1,3,3,1,1,1
+Tool and API Misuse,1,1,4,0,0,0,2
+Compatibility and Versioning,1,1,2,1,0,0,2
+Resilience and Error Handling,1,1,2,0,0,0,2
+Input Handling,1,1,1,0,0,0,2
+Intent Misalignment,0,0,1,1,0,0,0
+Referencing,0,0,1,0,0,0,1
+System Interaction,1,1,2,0,0,0,0
+Templating,1,1,2,0,0,0,0
+Auxiliary,0,0,1,0,0,0,0
+Logging,0,0,1,0,0,0,0
+Performance,0,0,1,0,0,0,0

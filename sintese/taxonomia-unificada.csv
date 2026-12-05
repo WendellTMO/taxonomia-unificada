@@ -1,0 +1,20 @@
+categoria,origem,situacao,num_fontes,num_estudos,num_niveis,subcategorias,estudos,niveis
+Conditional,Gang of Eight,Compartilhada,3,4,2,,C01; C02; C03; C06,Script; Reconciliação de estado
+Configuration Data,Gang of Eight,Compartilhada,10,11,6,Cache; Credential; File System; Network; Operating System and Software; Resource Arguments; Storage,C01; C02; C03; C04; C06; C08; C09; C11; S009; S014; W4415035879,Script; Teste; Ecossistema; Reconciliação de estado; Orquestrador; Código gerado por LLM
+Dependency,Gang of Eight,Compartilhada,6,7,3,Missing or Wrong Artifact; Ordering,C01; C02; C03; C04; C07; C11; S014,Script; Teste; Ecossistema
+Documentation,Gang of Eight,Específica,1,2,1,,C01; C02,Script
+Idempotency,Gang of Eight,Compartilhada,8,9,6,Inventory; Non-idempotence; Reconciliation Logic; State Inference,C01; C02; C04; C06; C11; S134; W4368408077; W4402442668; W4415035879,Script; Teste; Ecossistema; Reconciliação de estado; Orquestrador; Código gerado por LLM
+Security,Gang of Eight,Compartilhada,11,12,4,Access Control and Privileges; Insecure Communication; Secrets and Sensitive Data,C01; C02; C03; C05; C06; C10; C11; S009; S085; W4402442668; W4412129645; W7125925649,Script; Teste; Reconciliação de estado; Orquestrador
+Service,Gang of Eight,Compartilhada,7,8,2,Health Probes; Panic; Resource Allocation; Scheduling and Scaling,C01; C02; C03; C10; S009; S085; W4368408077; W4412129645,Script; Orquestrador
+Syntax,Gang of Eight,Compartilhada,8,9,4,,C01; C02; C03; C04; C05; C08; C09; C11; W4415035879,Script; Teste; Ecossistema; Código gerado por LLM
+Tool and API Misuse,Nova,Compartilhada,6,6,4,,C03; C04; C07; S014; W4402442668; W4415035879,Script; Ecossistema; Orquestrador; Código gerado por LLM
+Compatibility and Versioning,Nova,Compartilhada,5,5,3,,C03; C04; C05; C07; S009,Script; Ecossistema; Orquestrador
+Resilience and Error Handling,Nova,Compartilhada,4,4,3,,C04; C06; S009; W4368408077,Ecossistema; Reconciliação de estado; Orquestrador
+Input Handling,Nova,Compartilhada,3,3,2,,C04; W4368408077; W7125925649,Ecossistema; Orquestrador
+Intent Misalignment,Nova,Compartilhada,2,2,1,,C08; W4415035879,Código gerado por LLM
+Referencing,Nova,Compartilhada,2,2,2,,C03; W4415035879,Script; Código gerado por LLM
+System Interaction,Nova,Compartilhada,2,2,2,,C04; C07,Script; Ecossistema
+Templating,Nova,Compartilhada,2,2,2,,C04; W4415035879,Ecossistema; Código gerado por LLM
+Auxiliary,Nova,Específica,1,1,1,,C06,Reconciliação de estado
+Logging,Nova,Específica,1,1,1,,C11,Teste
+Performance,Nova,Específica,1,1,1,,C11,Teste

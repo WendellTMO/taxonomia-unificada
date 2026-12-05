@@ -1,0 +1,61 @@
+# Pacote de replicação
+
+Revisão sistemática "Rumo a uma Taxonomia Unificada de Defeitos em Infraestrutura como Código".
+Este pacote refaz as análises do artigo e mostra de onde vem cada número.
+
+## Rodar
+
+Precisa apenas do Python 3, sem instalar nada. Na pasta do pacote:
+
+```bash
+python3 reproduzir.py
+```
+
+No Windows, use `py reproduzir.py`. O comando refaz a síntese, as análises de sensibilidade e os dados das figuras.
+No fim, ele confere sete números do artigo e escreve "Tudo confere com o artigo".
+
+## Olhar
+
+Os arquivos `.csv` abrem em qualquer planilha. Os `.md` abrem em qualquer editor de texto ou direto no navegador do GitHub.
+
+| No artigo | Arquivo |
+| --- | --- |
+| Buscas no Scopus, no IEEE Xplore e na ACM (Seção 4.2) | `selecao/busca-scopus.md` e `selecao/busca-complementar.md` |
+| Triagem e leitura completa do Scopus (Seção 4.4) | `selecao/planilha-selecao.csv` e `selecao/leitura-completa-scopus.md` |
+| Snowballing e segunda leitura (Seções 4.5 e 4.6) | `snowballing/planilha-snowballing.csv` e `snowballing/registro-snowballing.md` |
+| Estudos do corpus (Tabela 4) | `extracao/extracao-estudos.csv` |
+| Categorias extraídas de cada estudo | `extracao/extracao-categorias.csv` |
+| Regras e mapeamento de cada categoria (Seção 4.8) | `sintese/regras-mapeamento.md` e `sintese/mapeamento.csv` |
+| Três rodadas de revisão do mapeamento | `sintese/revisao-mapeamento.md` |
+| Taxonomia unificada (Tabela 5) | `sintese/taxonomia-unificada-v1.md` |
+| Categorias por nível e por tecnologia (Tabelas 6 e 7) | `sintese/matriz-categoria-nivel.csv` e `sintese/matriz-categoria-tecnologia.csv` |
+| Consequências dos defeitos (Tabela 8 e Figura 5) | `sintese/matriz-categoria-consequencia.csv` |
+| Análises de sensibilidade (Seção 5.5 e Tabela 10) | `sintese/sensibilidade.md` |
+| Análise crítica (Seção 6.1) | `sintese/analise-critica.md` |
+| Comparação com El Hayani et al. (Seção 6.2) | `sintese/comparacao-el-hayani.md` |
+| Figuras 1 a 5 | `figuras/` |
+| Os 20 estudos com DOI e todas as referências do artigo | `referencias.md` |
+
+Os estudos aparecem nas planilhas pelos identificadores C01 a C20. A tabela no início de `referencias.md` liga cada identificador ao estudo e ao seu DOI.
+
+## Refazer a coleta (opcional)
+
+- O snowballing pode ser refeito com `python3 snowballing/snowballing_openalex.py`, seguido de `python3 snowballing/triagem_snowballing.py`. O OpenAlex muda com o tempo, então uma coleta nova pode trazer registros diferentes. As respostas usadas na revisão, coletadas em 20/11/2026, estão em `snowballing/brutos/`.
+- A planilha do Scopus pode ser refeita com uma exportação nova, com a coluna Abstract, e `python3 selecao/montar_planilha.py <exportacao.csv>`. A string de busca está em `selecao/busca-scopus.md`.
+- As buscas no IEEE Xplore e na ACM estão descritas em `selecao/busca-complementar.md`, com o nome de cada arquivo a salvar antes de rodar `python3 selecao/busca_complementar.py`.
+
+## Decisões e apoio de LLM
+
+- A coluna `sugestao` das planilhas de triagem traz a pré-triagem, feita com apoio de LLM (Claude).
+- As colunas que começam com `decisao` e a coluna `justificativa` trazem a decisão do pesquisador.
+- Nenhum registro existente apenas no arXiv entrou no corpus. A verificação está em `snowballing/arxiv-verificacao.csv`.
+
+## O que não está aqui
+
+- Os PDFs dos estudos e as exportações do Scopus, do IEEE Xplore e da ACM, com seus resumos, que têm direitos das editoras. Cada estudo tem DOI em `referencias.md`.
+
+Os resumos dos candidatos do snowballing vêm do OpenAlex e ficam em `snowballing/`, porque a regra de triagem por termos de IaC depende deles.
+
+## Licença
+
+Os scripts estão sob a licença MIT. Os dados e os textos estão sob a licença CC BY 4.0. O texto das duas está em `LICENSE`.

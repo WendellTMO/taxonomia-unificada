@@ -1,0 +1,161 @@
+estudo_id,dimensao,categoria,definicao,frequencia,impacto_relatado,categoria_gang_of_eight,observacao
+S009,Falta,Wrong Autoscale Trigger,Autoescalonamento de pods ou nós baseado em informação enganosa,,,,
+S009,Falta,Race Condition,Ações concorrentes cujo resultado depende do tempo (por exemplo em tabelas de rota),,,,
+S009,Falta,Unverifiable Certificate,Certificados que não podem ser verificados (por exemplo na rotação),,,,
+S009,Falta,Bug,Bug no Kubernetes em terceiros em plugins ou no código subjacente,13 de 81 incidentes,,,
+S009,Falta,Human Mistake,Comando ou configuração incorreta; inclui dimensionamento ruim de recursos e ajustes errados,33 de 81 incidentes,Pode saturar recursos e derrubar nós,,"19 do Kubernetes, 3 de plugins e 11 de software externo"
+S009,Falta,Unmanaged Upgrade,Mudança de especificação ou implementação com regressão,,,,
+S009,Falta,Overload,Pods demais ou com recursos demais para o cluster ou o nó,,,,
+S009,Falta,Low-Level Issues,Hardware ou drivers com defeito,,,,
+S009,Falta,Failing Application,Aplicação que gera muitos eventos ou pods com falha,,,,
+S009,Falha (gravidade 1),Timing Failure,Atraso na criação ou reinício de pods,,Menor gravidade da escala,,
+S009,Falha (gravidade 2),Less Resources,Pods apagados ou não criados; menos recursos que o pedido,,Afeta os SLOs de poucos serviços,,
+S009,Falha (gravidade 3),More Resources,Pods não apagados ou criados em excesso,,Custo e risco de esgotar recursos,,
+S009,Falha (gravidade 4),Service Network,Perda ou atraso na rede de um serviço,,Afeta poucos serviços,,
+S009,Falha (gravidade 5),Stall,Cluster perde a capacidade de reagir a mudanças; serviços em execução seguem de pé,,Afeta a evolução do cluster inteiro,,
+S009,Falha (gravidade 6),Cluster Outage,A maioria dos serviços cai,15 de 81 incidentes,Indisponibilidade do cluster inteiro,,
+S014,Parâmetro,Illegal Format,Valor com formato inválido (básico ou semântico),,,,Subcategorias: Basic-Value e Semantic-Value
+S014,Parâmetro,Illegal Value,Valor fora das restrições do parâmetro,,,,"Subcategorias: Value Range, Value Set, Uniqueness, Inclusion Dependency, Exclusion Dependency e Type Dependency"
+S014,Parâmetro,Illegal Existence,Parâmetro obrigatório ausente ou parâmetro sem efeito,,,,"Subcategorias: Missing Mandatory Parameters, Mandatory XOR Group, Conditional Mandatory e Dead (Ineffective) Parameters"
+S014,Parâmetro,Legal Value,Valor aceito pela ferramenta mas inadequado,,,,Subcategorias: Improper Values e Insecure Values
+S014,Parâmetro,Legal Existence,Parâmetro aceito mas mal escolhido,,,,Subcategorias: Aliases e Improper Alternative Parameters
+S014,Unidade de configuração,Module Misuse,Uso inadequado de um módulo,,,,"Inclui Environment Inconsistency, OS Incompatibility e Specific vs Generic Modules"
+S014,Unidade de configuração,Module Dependency Violation,Violação de dependência entre módulos,,,,"Inclui Control Dependency, Data Dependency, Missing Components e Incompatible Components"
+S085,Categoria,Access and Privileges,"Autorização, escalonamento de privilégio e políticas RBAC",23.8% dos posts,"Acesso não autorizado e exposição de dados; gravidade de Medium a High, conforme o tipo de objeto (Tabela 1)",,
+S085,Categoria,Resource Management and Probes,"Alocação de recursos, escalonamento e probes de saúde",21.5% dos posts,"Disputa por recursos e sobrecarga de nós; gravidade de Low a Medium, conforme o tipo de objeto (Tabela 1)",,
+S085,Categoria,Encryption and Permission Management,"Proteção de dados, segredos e TLS",20.3% dos posts,"Exposição de credenciais; gravidade de Low a High, conforme o tipo de objeto (Tabela 1)",,
+S085,Categoria,Image and Network Security,Origem das imagens e exposição de rede,19.0% dos posts,"Imagens não verificadas e serviços expostos; gravidade de Low a High, conforme o tipo de objeto (Tabela 1)",,
+S085,Categoria,Filesystem Configuration,"Acesso ao sistema de arquivos, volumes e persistência",15.4% dos posts,"Acesso ao host e perda de dados; gravidade de Low a High, conforme o tipo de objeto (Tabela 1)",,Gravidade por categoria está na Tabela 1 do artigo (não extraída)
+S134,Tipo,Reconciliation Bug,Defeito no laço de controle que reconcilia o estado desejado com o estado atual,52 de 311 (16%),Exemplo do artigo: laço de criação de pods esgota recursos e derruba o cluster,,
+S134,Gravidade,Major,Gravidade atribuída na issue,172 de 311,,,Conferir na Figura 4b
+S134,Gravidade,Minor,Gravidade atribuída na issue,102 de 311,,,Conferir na Figura 4b
+S134,Gravidade,Critical,Gravidade atribuída na issue,37 de 311,,,Conferir na Figura 4b
+S134,Componente,Special Interest Group (9 grupos),Componente do Kubernetes responsável pelo bug,API Machinery e Scheduling somam mais de 35%,,,Percentuais por grupo na Figura 4a; rótulos ilegíveis no texto extraído
+W4402442668,Causa raiz,Incorrect access control configuration,Permissões erradas impedem o operator de mexer nos recursos do Kubernetes,9 de 210 (4%),,,
+W4402442668,Causa raiz,Incorrect CRD,Especificação ou validação errada do Custom Resource Definition,20 de 210 (9%),,,
+W4402442668,Causa raiz,Incorrect state observation and analysis,O operator não observa ou analisa mal as mudanças de estado,125 de 210 (60%),,,
+W4402442668,Causa raiz,Incorrect reconciliation,Laço de reconciliação errado: ordem ou sincronização das operações e violação da especificação,56 de 210 (27%),,,
+W4402442668,Impacto,Operator outage,O operator cai e reinicia em laço,31 de 210,Operator indisponível,,
+W4402442668,Impacto,Operator malfunction,O operator deixa de atender certos pedidos,42 de 210,Operações não executadas,,
+W4402442668,Impacto,Explicit system errors,A reconciliação falha com erro visível,34 de 210,Nós travados ou com erro,,
+W4402442668,Impacto,Unstable state,O cluster alterna entre estados sem erro visível,10 de 210,Falha silenciosa,,
+W4402442668,Impacto,Undesired state,O cluster termina num estado errado sem erro visível,93 de 210,Falha silenciosa,,
+W4415035879,Erro,Attribute & Parameter,Atributo ou parâmetro do módulo configurado errado,17.6% das falhas,Script não chega ao estado pedido,,Grupo: conhecimento do módulo (26.2%)
+W4415035879,Erro,Module,Módulo errado ou mal usado,8.6% das falhas,Script não chega ao estado pedido,,Grupo: conhecimento do módulo (26.2%)
+W4415035879,Erro,Variable,Variável mal definida ou mal usada,12.3% das falhas,Script não chega ao estado pedido,,Grupo: reconciliação de estado (42.1%)
+W4415035879,Erro,Host,Host ou inventário errado,10.4% das falhas,Script não chega ao estado pedido,,Grupo: reconciliação de estado (42.1%)
+W4415035879,Erro,Path,Caminho de arquivo errado,10.5% das falhas,Script não chega ao estado pedido,,Grupo: reconciliação de estado (42.1%)
+W4415035879,Erro,Template,Erro em template Jinja2,9.0% das falhas,Script não chega ao estado pedido,,Grupo: reconciliação de estado (42.1%)
+W4415035879,Erro,Logic & Compliance,Lógica errada ou requisito da tarefa não cumprido,,,,Frequência na Tabela 3 do artigo (não extraída)
+W4415035879,Erro,Output Format,Saída no formato errado,,,,Frequência na Tabela 3 do artigo (não extraída)
+W4415035879,Erro,Syntax,Erro de sintaxe YAML ou Ansible,,,,Frequente em modelos de raciocínio destilados
+W4412129645,Categoria,Resource,Requisição e limite de CPU e memória mal configurados,,,,
+W4412129645,Categoria,Probe,Liveness e readiness probes mal configuradas,,,,
+W4412129645,Categoria,Security,Configuração de securityContext e permissões,,,,
+W4412129645,Categoria,Elasticity,Afinidade e escalonamento que impedem o autoescalonamento,,Falha aparece só em tempo de execução e afeta a escalabilidade,,
+C01,Categoria,Conditional,Lógica ou valor de condição errado num ramo do script,0.3 / 0.04 / 0.3 / 0.1% dos commits (GHB/MOZ/OST/WIK),,,
+C01,Categoria,Configuration Data,Dado de configuração errado no script,9.5 / 3.8 / 11.5 / 7.2% dos commits,Falha de tarefa de implantação e erro de provisionamento,,Categoria mais frequente; subcategoria network domina
+C01,Categoria,Dependency,Artefato do qual o script depende está ausente ou mal especificado,1.8 / 1.3 / 2.4 / 1.7% dos commits,,,
+C01,Categoria,Documentation,"Informação errada em comentário, nota ou README",1.7 / 0.8 / 1.6 / 1.5% dos commits,,,
+C01,Categoria,Idempotency,Execuções repetidas deixam o ambiente diferente da primeira,0.1 / 0.01 / 0.3 / 0.01% dos commits,,,Única categoria própria de IaC segundo os autores
+C01,Categoria,Security,"Violação de confidencialidade, integridade ou disponibilidade",0.1 / 0.5 / 0.5 / 0.1% dos commits,,,
+C01,Categoria,Service,Provisionamento errado ou baixa disponibilidade de serviços,1.4 / 2.6 / 1.8 / 3.0% dos commits,Serviço provisionado fica indisponível,,
+C01,Categoria,Syntax,Erro de sintaxe no script,2.8 / 1.7 / 2.3 / 2.4% dos commits,,,
+C02,Categoria,Conditional,Lógica ou condição de ramificação com falha (Logic no original),6.0 / 4.3 / 2.2% dos commits (PIPr/VTEX/Nubank),,,
+C02,Categoria,Configuration Data,Configuração ou valor incorreto (Configuration no original),10.1 / 10.5 / 12.1% dos commits,A troca de uma porta afeta a comunicação entre componentes,,"Subcategorias: network 61.91% a 65.84%, credential 30.21% a 42.77%, file system 3.61% a 14.07%, storage 2.41% a 4.39% e cache 0.19% a 1.81%. Storage inclui alocação de recurso de armazenamento; Network inclui endpoints de API. Inclui erros de concorrência"
+C02,Categoria,Dependency,"Requisito externo ausente ou mal especificado, como pacote ou arquivo",9.8 / 7.4 / 3.2% dos commits,,,
+C02,Categoria,Documentation,Informação incorreta em comentário ou README,6.5 / 5.3 / 4.5% dos commits,,,
+C02,Categoria,Idempotency,Execuções repetidas causam mudanças não pretendidas,0.1 / 0.0 / 0.0% dos commits,,,Os autores a tratam como categoria própria do contexto de IaC
+C02,Categoria,Security,"Introduz vulnerabilidade, como expor segredos",0.6 / 0.4 / 0.4% dos commits,,,
+C02,Categoria,Service,Problema ao provisionar ou gerenciar serviços como banco de dados ou servidor web (Cloud no original),6.3 / 2.6 / 2.5% dos commits,Panic: reboot e health check falhando,,"Resource 77.78% a 85.75% (recurso mal configurado ou mal posicionado); Panic 18.23% a 24.07% (falha inesperada em sistema bem configurado, por mudança do provedor)"
+C02,Categoria,Syntax,Erro gramatical básico no código; inclui erros de tipo,3.3 / 2.3 / 2.2% dos commits,,,
+C03,Categoria,Conditional,Lógica condicional errada,40 de 719,Crash 13; configuração não executada 9; artefato incorreto 9; outage 6,,
+C03,Categoria,Container Provisioning,Argumentos de linha de comando ou recursos do contêiner errados,52 de 719,Outage 24; operação incorreta 8,,
+C03,Categoria,Custom Resource,Custom resource mal definido,46 de 719,Crash 13; outage 13,,
+C03,Categoria,Data Fields,"Sintaxe, tipo, codificação ou restrição de campo violada",87 de 719,Crash 57; outage 15,,
+C03,Categoria,Entity Referencing,Referência errada a outro objeto,125 de 719,Crash 34; outage 26; operação incorreta 25,,Categoria mais frequente
+C03,Categoria,Incorrect Helming,Uso errado do Helm,13 de 719,Configuração não executada 8,,
+C03,Categoria,Namespaces,Namespace errado,15 de 719,Operação incorreta 11,,
+C03,Categoria,Orphanism,Recurso não desalocado ou sem referência,10 de 719,Desempenho 7,,
+C03,Categoria,Pod Scheduling,Agendamento de pods errado,12 de 719,Outage 4,,
+C03,Categoria,Probing,Probes de saúde mal configuradas,22 de 719,Outage 12,,
+C03,Categoria,Property Annotation,Anotação de propriedade errada,12 de 719,Distribuído entre várias consequências,,
+C03,Categoria,Security,"Controle de acesso, dados sensíveis, portas privilegiadas e security context",92 de 719,Operação incorreta 63; outage 12; exposição de dados 9,,
+C03,Categoria,Unsatisfied Dependency,Dependência não satisfeita,105 de 719,Operação incorreta 46; outage 29,,
+C03,Categoria,Version Incompatibility,Versões incompatíveis de API ou componente,58 de 719,Crash 17; outage 15,,
+C03,Categoria,Volume Mounting,Montagem de volume errada,30 de 719,Outage 13,,
+C04,Sintoma,External Configuration Failure,O programa falha ao executar operações no sistema,132 de 360,Falha da implantação,,
+C04,Sintoma,Misconfiguration,O sistema fica configurado de forma errada,98 de 360,Serviços configurados errado,,
+C04,Sintoma,Internal Error (Crash),Término abrupto do programa ou do módulo,89 de 360,Execução interrompida,,
+C04,Sintoma,Idempotency Issue,Execuções repetidas mudam o sistema,23 de 360,,,
+C04,Sintoma,Misleading Report,Relatório de execução enganoso,13 de 360,,,
+C04,Sintoma,Performance Issue,Execução lenta,5 de 360,,,
+C04,Causa raiz,System Interaction,Comando ou operação errada sobre o sistema,87 de 360,,,
+C04,Causa raiz,Compatibility,"Versão de SO, plataforma ou software de terceiros não tratada",83 de 360,,,
+C04,Causa raiz,State Handling,Leitura ou comparação errada do estado do sistema,"52 de 360 (49 em unidades de configuração e 3 em programas de IaC, Figura 6)",,,Contagem na Figura 6 (não extraída)
+C04,Causa raiz,Input Handling,Tratamento errado dos parâmetros de entrada,40 de 360,,,
+C04,Causa raiz,Resilience,Falta de tratamento para falhas e terminações abruptas,22 de 360,,,
+C04,Causa raiz,API-related,Uso errado da API da ferramenta,19 de 360,,,
+C04,Causa raiz,Template,Template Jinja2 gera arquivo de configuração errado,21 de 360,Leva a misconfiguration,,Só em programas IaC
+C04,Causa raiz,Dependency,Ordem entre unidades de configuração ausente ou circular,14 de 360,,,Só em programas IaC
+C04,Causa raiz,Invalid DSL,Código viola a sintaxe ou a semântica da DSL,5 de 360,,,Só em programas IaC
+C04,Causa raiz,Hardcoded Values,Valor fixo no código,"17 de 360 (só em programas de IaC, Figura 6)",,,Só em programas IaC; contagem não extraída
+C05,Grupo,General Maintenance,"Correções gerais em módulos, políticas e variáveis",5.052 commits (74.86%),,,Grupo genérico
+C05,Grupo,Dependency & Version Management,Restrições de versão de provider e módulo,231 commits (3.42%),Erros no terraform plan,,Classe de falta: version-constraint
+C05,Grupo,Typographical & Spelling Errors,Erros de digitação,93 commits (1.38%),Pode causar falha de implantação,,
+C05,Grupo,HCL Syntax & Formatting,Formatação e sintaxe HCL,68 commits (1.01%),,,
+C05,Grupo,Security & SCA Compliance,Correção ou supressão de alertas do Checkov,49 commits (0.73%),,,Classe de falta: static-analysis suppression
+C05,Grupo,Static Analysis & Linter Fixes,Violações apontadas pelo tflint,46 commits (0.68%),,,
+C06,Categoria,Auxiliary,Defeitos em funções auxiliares da reconciliação,36 de 5.110,,,Categoria inédita
+C06,Categoria,Conditional,Lógica condicional errada,184 de 5.110,,,
+C06,Categoria,Idempotence,Violação de idempotência,179 de 5.110,,,
+C06,Categoria,Inventory,Erros ao gerenciar o inventário da infraestrutura,1.866 de 5.110,,,"Categoria inédita e a mais frequente; subcategorias cache, computing resource, load balancer e serverless"
+C06,Categoria,Security,"Controle de acesso, condição de corrida e gestão de segredos",476 de 5.110,,,
+C06,Categoria,State Inquiry,Inferência do estado e roteamento errados,1.020 de 5.110,,,
+C06,Categoria,State Regulation,"Execução errada para chegar ao estado desejado (async, delegate e executor)",659 de 5.110,,,Categoria inédita
+C06,Categoria,Type,Erros de tipo de dado,690 de 5.110,,,
+C07,Categoria,Environment Inference,Suposição ou referência errada sobre o ambiente de execução,2.006 de 2.110 falhas na execução original (Tabela 2),Playbook não executa,,10 tipos de exceção; contagem por rodada na Tabela 2
+C07,Categoria,Deprecation,Componente ou recurso obsoleto,38 de 2.110 falhas na execução original (Tabela 2),Playbook não executa,,3 tipos de exceção
+C07,Categoria,Play Semantics,Interpretação ou execução errada de comandos pelo Ansible,58 de 2.110 falhas na execução original (Tabela 2),Playbook não executa,,13 tipos de exceção
+C07,Categoria,File Operations,"Leitura, escrita ou remoção de arquivo",8 de 2.110 falhas na execução original (Tabela 2),Playbook não executa,,3 tipos de exceção
+C08,Onde aparece,Syntax,Viola as regras da linguagem Terraform,12 (GPT-4o),Validação técnica falha,,
+C08,Onde aparece,Schema,"Argumento, atributo, bloco ou recurso fora da especificação do provider","731 (GPT-4o, Tabela 2)",Validação técnica falha,,Argumento não permitido (326) e argumento obrigatório ausente (140) dominam
+C08,Onde aparece,Runtime,Problema na execução,"31 (GPT-4o, Tabela 2)",Validação técnica falha,,
+C08,Onde aparece,Intent,Infraestrutura válida que não atende ao pedido,46 (GPT-4o),Infraestrutura não faz o que foi pedido,,Subcategorias: misaligned resource e misconfiguration
+C08,Falha do LLM,Factual Incorrectness,O LLM usa fato errado sobre a ferramenta,503 técnicas e 11 de intenção (GPT-4o),,,
+C08,Falha do LLM,Incompleteness,O LLM deixa de fora algo necessário,205 técnicas e 14 de intenção (GPT-4o),,,
+C08,Falha do LLM,Contextual Reasoning Failure,O LLM erra o raciocínio sobre o contexto,54 técnicas e 21 de intenção (GPT-4o),,,
+C08,Falha do LLM,Structural Deficit,Estrutura do código mal planejada,12 técnicas e 0 de intenção (GPT-4o),,,
+C09,Erro,Missing Value,Parâmetro definido sem valor,14.69% das falhas,Falha na implantação,,
+C09,Erro,Self-defined Property,Propriedade inventada ou de outro serviço,6.44% das falhas,Falha na sintaxe,,
+C09,Erro,Null Substitution,Fn::Sub usado sem variáveis,3.09% das falhas,Falha na sintaxe,,
+C09,Erro,Unnecessary Whitespace,Espaços sobrando dentro de colchetes,2.92% das falhas,Falha no formato,,
+C09,Erro,Arbitrary Default Value,Valor padrão inventado para parâmetro,1.19% das falhas,Falha na implantação,,
+C10,Categoria,Absent Resource Limit,Contêiner sem limite de recursos,80 de 1.051,,,
+C10,Categoria,Absent securityContext,Pod sem securityContext,83 de 1.051,,,
+C10,Categoria,Activation of hostIPC,Contêineres compartilham o IPC do host,1 de 1.051,,,
+C10,Categoria,Activation of hostNetwork,Pod roda na rede do host,14 de 1.051,,,
+C10,Categoria,Activation of hostPID,Contêineres compartilham o espaço de processos do host,5 de 1.051,,,
+C10,Categoria,Capability Misuse,Capabilities do Linux ativadas sem necessidade,20 de 1.051,,,
+C10,Categoria,Docker Socket Mounting,Montagem do socket do Docker,4 de 1.051,Vaza informação de outros contêineres,,
+C10,Categoria,Escalated Privileges for Child Container Processes,Processos filhos podem ganhar privilégio,3 de 1.051,,,
+C10,Categoria,Hard-coded Secret,Segredo escrito no manifesto,219 de 1.051,Exposição de credenciais,,
+C10,Categoria,Insecure HTTP,HTTP sem TLS,612 de 1.051,,,Categoria mais frequente
+C10,Categoria,Privileged securityContext,securityContext privilegiado,10 de 1.051,Anula o controle de acesso,,
+C11,Categoria,Configuration,Configuração errada no script de teste,55 de 147,,,
+C11,Categoria,Dependency,Dependência ausente no ambiente de teste,40 de 147,Teste falha,,
+C11,Categoria,Idempotency,Teste dá resultado diferente em execuções repetidas,3 de 147,Teste falha,,
+C11,Categoria,Performance,Tempo de execução a mais (artifact splurging e outros),17 de 147,,,
+C11,Categoria,Logging,"Log demais, de menos ou duplicado",13 de 147,Dificulta a depuração,,
+C11,Categoria,Security,Bugs de segurança no teste,11 de 147,,,
+C11,Categoria,Style,Problemas de estilo,8 de 147,,,
+W7125925649,Causa raiz,Missing Validation,O controller usa um campo controlado pelo usuário sem validar,108 de 125 (86.4%),Acesso não autorizado e escalada de privilégio,,"Subcausas: mudança de fronteira de confiança (47.2%), conteúdo malicioso de fontes externas (23.2%) e confusão de responsabilidade de validação (16.0%)"
+W7125925649,Causa raiz,Wrong Validation,O controller valida o campo de forma errada,17 de 125 (13.6%),Acesso não autorizado e escalada de privilégio,,"Conteúdo ignorado (10.4%), tipo (0.8%) e erro do desenvolvedor (2.4%)"
+W7125925649,Campo vulnerável,Vulnerable Field Location and Function,"Seção do recurso (spec, metadata ou status) e função do campo",147 campos em 55 recursos,,,"spec 74.1%, metadata 23.8%, status 2.1%"
+W4368408077,Categoria,Status Conditions,O controller lê ou atualiza errado as condições de prontidão dos recursos,40 de 103,,,Inclui condições de corrida
+W4368408077,Categoria,Kubernetes Interactions,Controllers do Knative e do Kubernetes interferem um no outro,32 de 103,,,
+W4368408077,Categoria,Configuration,A plataforma implementa errado um parâmetro de configuração ou combinações de valores,28 de 103,,,Os autores excluem a misconfiguration feita pelo usuário
+W4368408077,Categoria,Autoscaling,"Escala de recursos errada para a carga, inclusive scale-to-zero",27 de 103,"Indisponibilidade, desempenho ruim ou consumo excessivo",,
+W4368408077,Categoria,Request Routing,Distribuição errada de requisições entre instâncias,18 de 103,Desempenho e uso de recursos piores,,
+W4368408077,Categoria,Version Semantics,Gestão errada das revisões da função e do rollback,7 de 103,,,
+W4368408077,Categoria,Invocation History,Tratamento de falha diferente conforme a função já foi executada,5 de 103,Uso de recursos subótimo,,

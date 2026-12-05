@@ -1,0 +1,9 @@
+categoria,Compiler Warning,Configuration Inexecutability,Crash,Diagnose Inability,Exposure of Unauthorized Data,Hang,Incorrect Artifact Generation,Incorrect Operations,Incorrect Rendering,Outage,Performance,Unpredictable Responses
+Conditional,0,9,13,0,0,1,9,1,0,6,0,1
+Configuration Data,2,10,69,5,0,7,1,24,0,55,7,1
+Dependency,0,1,6,7,0,6,0,46,0,29,7,3
+Security,1,0,2,4,9,1,0,63,0,12,0,0
+Service,0,2,5,0,0,0,0,5,0,16,12,4
+Tool and API Misuse,0,11,14,6,0,1,2,6,0,16,2,1
+Compatibility and Versioning,7,0,17,2,0,1,1,13,0,15,0,2
+Referencing,0,19,35,5,0,1,2,36,2,29,7,4
