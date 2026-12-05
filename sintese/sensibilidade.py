@@ -21,6 +21,7 @@ GRUPO = {
 }
 SEM_LINHAGEM = ("C01", "C02")
 NASIRI = "S014"
+SUN = "W4412129645"  # KubeChecker; com Nasiri, os dois estudos baseados em documentação
 SUBS_ESTADO = ("State Inference", "Reconciliation Logic", "Inventory")
 
 
@@ -183,6 +184,7 @@ def main():
         ("Sem os sete estudos com Rahman como autor", todos - rahman),
         ("Sem a linhagem do Gang of Eight", todos - set(SEM_LINHAGEM)),
         ("Sem Nasiri et al. (2025)", todos - {NASIRI}),
+        ("Sem os dois estudos baseados em documentação", todos - {NASIRI, SUN}),
     ]
     linhas_md += ["", "## 5. Categorias mais recorrentes em subconjuntos do corpus", "",
                   "| Subconjunto | Estudos | Seis categorias com mais fontes |", "| --- | --- | --- |"]

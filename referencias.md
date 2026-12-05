@@ -65,7 +65,7 @@ MAHATHEVAN, K. et al. BugsInKube: a collection of reconciliation bugs. In: ASIA-
 
 MENDIS, P. et al. Evaluating the quality of open source Ansible playbooks: an executability perspective. In: INTERNATIONAL WORKSHOP ON SOFTWARE ENGINEERING AND AI FOR DATA QUALITY IN CYBER-PHYSICAL SYSTEMS/INTERNET OF THINGS (SEA4DQ), 4., 2024. p. 2-5. DOI [10.1145/3663530.3665019](https://doi.org/10.1145/3663530.3665019).
 
-NASIRI, R. et al. Towards a taxonomy of infrastructure as code misconfigurations: an Ansible study. In: **Service-Oriented Computing (SummerSOC 2024)**. Cham: Springer, 2025. (Communications in Computer and Information Science). p. 83-103. DOI [10.1007/978-3-031-72578-4\_5](https://doi.org/10.1007/978-3-031-72578-4\_5).
+NASIRI, R. et al. Towards a taxonomy of infrastructure as code misconfigurations: an Ansible study. In: **Service-Oriented Computing (SummerSOC 2024)**. Cham: Springer, 2025. (Communications in Computer and Information Science). p. 83-103. DOI [10.1007/978-3-031-72578-4_5](https://doi.org/10.1007/978-3-031-72578-4_5).
 
 NEKRASOV, R. et al. IaC generation with LLMs: an error taxonomy and a study on configuration knowledge injection. **ACM Transactions on Software Engineering and Methodology**, 2026. DOI [10.1145/3817608](https://doi.org/10.1145/3817608).
 
