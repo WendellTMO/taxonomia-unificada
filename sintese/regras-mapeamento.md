@@ -52,4 +52,4 @@ Uma categoria de origem pode ir para mais de uma categoria unificada quando o pr
 
 ## 7. Conflito de interesse
 
-O autor da revisão é autor de um dos estudos que usam o Gang of Eight como base (Oliveira et al., 2025). As regras acima foram escritas antes do mapeamento. A proporção da regra 6 mostra o quanto a base serviu, e a comparação com as 9 categorias de El Hayani et al. (2027) dá um segundo enquadramento independente.
+O autor da revisão é autor de um dos estudos que usam o Gang of Eight como base (Oliveira et al., 2025). As regras acima foram escritas antes do mapeamento, exceto a regra 5a, acrescentada na revisão com o pesquisador. A proporção da regra 6 mostra o quanto a base serviu, e a comparação com as 9 categorias de El Hayani et al. (2027) dá um segundo enquadramento independente.

@@ -1,6 +1,6 @@
 # Análise crítica das taxonomias
 
-Base: os 20 estudos do corpus final (`tabela-comparativa.md`) e o mapeamento (`mapeamento.csv`). Cada ponto traz o número que o sustenta.
+Base: os 20 estudos do corpus final (`extracao/extracao-estudos.csv`) e o mapeamento (`mapeamento.csv`). Cada ponto traz o número que o sustenta.
 
 ## 1. Concentração em um grupo de pesquisa
 
