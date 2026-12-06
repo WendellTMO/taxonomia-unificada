@@ -37,7 +37,7 @@ O motivo de cada ausência ainda não foi conferido. As causas possíveis são o
 
 ## Pré-triagem pelo título
 
-A coluna `sugestao` de `planilha-selecao.csv` foi gerada por `montar_planilha.py`. As sugestões foram montadas com apoio de LLM (Claude): pelo título para os 120 fora do tema e pelo resumo para os 24 que tratam de IaC ou configuração. A decisão final de cada registro é do pesquisador.
+A coluna `sugestao` de `planilha-selecao.csv` foi gerada por `montar_planilha.py`. As sugestões são a avaliação do modelo de linguagem (Claude), que atuou como segundo avaliador: pelo título para os 120 fora do tema e pelo resumo para os 24 que tratam de IaC ou configuração. A decisão final de cada registro é do avaliador humano.
 
 | Sugestão | Registros |
 | --- | --- |

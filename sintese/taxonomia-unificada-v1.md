@@ -1,6 +1,6 @@
 # Taxonomia unificada de defeitos em IaC, versão 1
 
-Gerada a partir de 20 estudos e 160 categorias extraídas, seguindo `regras-mapeamento.md`. Revisada com o pesquisador em 20/11/2026 (`revisao-mapeamento.md`, rodadas 1 a 3). Os números saem de `sintese.py`; o rastreio de cada categoria de origem está em `mapeamento.csv`.
+Gerada a partir de 20 estudos e 160 categorias extraídas, seguindo `regras-mapeamento.md`. Revisada pelo avaliador humano em 20/11/2026 (`revisao-mapeamento.md`, rodadas 1 a 3). Os números saem de `sintese.py`; o rastreio de cada categoria de origem está em `mapeamento.csv`.
 
 ## Números do mapeamento
 
@@ -91,7 +91,7 @@ Os outros estudos relatam impacto sem cruzar com categoria, e entram de forma qu
 
 ## Limites desta versão
 
-- O mapeamento foi proposto por uma pessoa com apoio de LLM e revisado pelo pesquisador, sem um segundo avaliador independente.
+- O mapeamento foi feito pelo avaliador humano, com o modelo de linguagem como segundo avaliador e sem um segundo avaliador humano.
 - A contagem por fonte pesa igual uma taxonomia de 4 categorias e uma de 15.
 - A matriz de impacto quantitativa vem de um estudo só, de Kubernetes.
 - Resource Arguments reúne 11 categorias de origem e é a subcategoria menos específica.

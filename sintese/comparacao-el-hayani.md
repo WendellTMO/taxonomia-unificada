@@ -1,6 +1,6 @@
 # Comparação com as categorias de El Hayani et al. (2027)
 
-Base: as 9 categorias e as subcategorias do pacote de replicação deles (`data/raw_data/classifications.md`, Zenodo v3.0, cópia em `artigos/05-revisoes-relacionadas/2027-elhayani-pacote-replicacao-v3.0.zip`) e as 19 categorias da nossa taxonomia (`taxonomia-unificada-v1.md`).
+Base: as 9 categorias e as subcategorias do pacote de replicação deles (`data/raw_data/classifications.md`, Zenodo v3.0) e as 19 categorias da nossa taxonomia (`taxonomia-unificada-v1.md`).
 
 ## Correspondência
 

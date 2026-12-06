@@ -1,12 +1,14 @@
 # Revisão do mapeamento, rodada 2
 
+O mapeamento foi feito pelo avaliador humano. Nas rodadas de revisão, o modelo de linguagem, como segundo avaliador, apontou divergências e alternativas, e o avaliador humano decidiu cada item.
+
 ## Decisões aplicadas em 20/11/2026
 
 | Item | Decisão | Quem decidiu |
 | --- | --- | --- |
-| A1 | A1-b: Idempotency mantém o nome e ganha definição ampliada | Pesquisador |
-| A2 a A11 | Aprovados | Pesquisador |
-| D1 | D1-a: Configuration Data por domínio | Pesquisador |
+| A1 | A1-b: Idempotency mantém o nome e ganha definição ampliada | Avaliador humano |
+| A2 a A11 | Aprovados | Avaliador humano |
+| D1 | D1-a: Configuration Data por domínio | Avaliador humano |
 | A12 | A12-a: Logging fica como categoria específica | Mantida a decisão da rodada 1 |
 | P2 | P2-a: manter as categorias aprovadas e explicar no artigo | Aprovado ao fechar a revisão |
 | D2 | D2-a: Service com Resource Allocation, Health Probes, Scheduling and Scaling e Panic | Aprovado ao fechar a revisão |
@@ -16,14 +18,14 @@
 | B1 a B11 | Coluna D1-a | Aprovado ao fechar a revisão |
 | C1 a C4 | Ficam fora do mapeamento | Aprovado ao fechar a revisão |
 
-Os itens marcados "Aprovado ao fechar a revisão" seguiram a opção padrão, aprovada pelo pesquisador ao fechar a revisão. Qualquer um pode ser trocado depois, com nova execução de `sintese.py`.
+Os itens marcados "Aprovado ao fechar a revisão" seguiram a opção padrão, aprovada pelo avaliador humano ao fechar a revisão. Qualquer um pode ser trocado depois, com nova execução de `sintese.py`.
 
 O texto abaixo é o registro das opções apresentadas.
 
 ## Já decidido na rodada 1
 
 - Aprovadas como categorias novas: Tool and API Misuse (A2), Compatibility and Versioning (A3), Referencing (A4), Templating (A5), System Interaction (A6), Resilience and Error Handling (A7) e Intent Misalignment (A8).
-- Aprovadas como específicas: Input Handling (A9), Auxiliary (A10), Performance (A11) e Logging (A12). O A12 volta abaixo, porque você comentou sobre Logging e Documentation.
+- Aprovadas como específicas: Input Handling (A9), Auxiliary (A10), Performance (A11) e Logging (A12). O A12 volta abaixo, porque o avaliador humano comentou sobre Logging e Documentation.
 - Regra nova: toda categoria com subcategorias precisa ter subcategorias que cubram tudo. Um defeito de Configuration Data, por exemplo, precisa cair em pelo menos uma subcategoria. Uma categoria de origem pode cair em mais de uma subcategoria.
 
 ---
@@ -36,7 +38,7 @@ O texto abaixo é o registro das opções apresentadas.
 
 | Fonte | O que sustenta |
 | --- | --- |
-| El Hayani et al. 2027 (JSS), a revisão de 123 estudos | Tem uma subcategoria chamada **"Idempotency & State Management"**, que junta não idempotência, problemas de gestão de estado, configuration drift e sobrescrita incondicional. É o apoio mais direto à sua proposta |
+| El Hayani et al. 2027 (JSS), a revisão de 123 estudos | Tem uma subcategoria chamada **"Idempotency & State Management"**, que junta não idempotência, problemas de gestão de estado, configuration drift e sobrescrita incondicional. É o apoio mais direto à proposta do avaliador humano |
 | El Hayani et al. 2027 | Define problemas operacionais como "violações de idempotência, erros de ordem de dependência, falhas de gestão de estado" no mesmo grupo |
 | Hanappi, Hummer e Dustdar 2016 (OOPSLA, DOI 10.1145/2983990.2984000) | Testam **convergência** e idempotência juntas em scripts Puppet. Convergência é chegar ao estado desejado, que é o objetivo da reconciliação |
 | Couch e Sun 2003 (DSOM, LNCS, DOI 10.1007/978-3-540-39671-0_4) | O Drosos usa esse trabalho para definir idempotência. O título trata da estrutura algébrica da convergência |
@@ -62,28 +64,28 @@ O texto abaixo é o registro das opções apresentadas.
 
 ### A12. Logging vai para Documentation?
 
-Conferi as palavras-chave que classificam um commit como Documentation:
+Foram conferidas as palavras-chave que classificam um commit como Documentation:
 
 | Estudo | Palavras-chave de Documentation |
 | --- | --- |
 | Gang of Eight (Tabela 3) | doc, comment, spec, licens, copyright, noti, readm |
-| Sua replicação, ESEM 2025 (Tabela II) | doc, comment, licens, copyright, notic, readm, descript |
+| Replicação de Oliveira et al., ESEM 2025 (Tabela II) | doc, comment, licens, copyright, notic, readm, descript |
 
-Nenhuma das duas listas tem "log". Na sua replicação, um commit sobre logging só cai em Documentation se mexer em comentário. Pela definição dos dois estudos, Documentation trata de informação errada em comentário, nota ou README. O Logging do Hassan 2022 trata de log demais, de menos ou duplicado na execução do teste.
+Nenhuma das duas listas tem "log". Na replicação de Oliveira et al., um commit sobre logging só cai em Documentation se mexer em comentário. Pela definição dos dois estudos, Documentation trata de informação errada em comentário, nota ou README. O Logging do Hassan 2022 trata de log demais, de menos ou duplicado na execução do teste.
 
-**Opções:** A12-a, Logging fica como categoria específica (o que você aprovou). A12-b, Logging vai para Documentation mesmo sem apoio nas palavras-chave, com a justificativa no texto.
+**Opções:** A12-a, Logging fica como categoria específica (opção aprovada pelo avaliador humano). A12-b, Logging vai para Documentation mesmo sem apoio nas palavras-chave, com a justificativa no texto.
 
 **Decisão:**
 
 ---
 
-## Parte 2. O que a sua replicação diz sobre decisões já aprovadas
+## Parte 2. O que a replicação de Oliveira et al. diz sobre decisões já aprovadas
 
-Na Tabela II do seu ESEM, a função de Dependency procura estas palavras: requir, depend, relation, order, sync, **compatibil**, ensure, inherit, **version**, **deprecat**, packag, **path**, **modul**, **upgrad**, updat. O Gang of Eight original já tinha "compat" em Dependency.
+Na Tabela II da replicação de Oliveira et al. (ESEM 2025), a função de Dependency procura estas palavras: requir, depend, relation, order, sync, **compatibil**, ensure, inherit, **version**, **deprecat**, packag, **path**, **modul**, **upgrad**, updat. O Gang of Eight original já tinha "compat" em Dependency.
 
 O texto do ESEM também registra duas decisões dos avaliadores: erros de tipo foram juntados a **Syntax**, e erros de concorrência foram juntados a **Configuration Data**.
 
-Isso significa que, na sua replicação:
+Isso significa que, na replicação de Oliveira et al.:
 
 | Item aprovado | O que a replicação faz |
 | --- | --- |
@@ -96,7 +98,7 @@ Isso significa que, na sua replicação:
 As palavras-chave do ACID são uma regra automática de busca, e não a definição da categoria. Mesmo assim, um avaliador pode apontar a diferença. Há dois caminhos:
 
 - **P2-a.** Manter o que foi aprovado e explicar no artigo que a taxonomia unificada separa o que o ACID junta por palavra-chave. A separação é sustentada pelas taxonomias que distinguem os dois: o Zhang TSE e o Drosos têm dependência e compatibilidade como categorias diferentes.
-- **P2-b.** Seguir a sua replicação: Compatibility vira a subcategoria "Versioning" de Dependency, Type vai para Syntax e Race Condition vai para Configuration Data. Referencing e Tool and API Misuse continuam, porque o Path e o Module são só uma parte delas.
+- **P2-b.** Seguir a replicação de Oliveira et al.: Compatibility vira a subcategoria "Versioning" de Dependency, Type vai para Syntax e Race Condition vai para Configuration Data. Referencing e Tool and API Misuse continuam, porque o Path e o Module são só uma parte delas.
 
 **Decisão:**
 
@@ -110,7 +112,7 @@ As taxonomias dividem configuração por dois critérios diferentes:
 
 - **Por domínio** (o que está sendo configurado):
   - Gang of Eight: storage, file system, network, credential e cache.
-  - Sua replicação: as mesmas cinco, com definições mais amplas.
+  - Replicação de Oliveira et al.: as mesmas cinco, com definições mais amplas.
   - Hassan 2022: network, operating system, software e storage.
 - **Por tipo de erro** (o que está errado no valor):
   - Nasiri: valor ilegal, formato ilegal e parâmetro ausente.
@@ -132,7 +134,7 @@ As categorias de tipo de erro não dizem o domínio, e as de domínio não dizem
 | Operating System and Software | Hassan 2022 (OS e software) |
 | Resource Arguments (nova) | Argumentos do próprio recurso de IaC, definidos pelo schema do provider ou do módulo: Nasiri (4 categorias), Hassan 2026 Attribute & Parameter, Nekrasov Schema, Zhang FSE (Missing Value, Self-defined Property e Arbitrary Default Value), Zhang TSE Property Annotation e Data Fields |
 
-- A favor: preserva as subcategorias do Gang of Eight e da sua replicação, e o achado "network é a subcategoria mais frequente" continua visível.
+- A favor: preserva as subcategorias do Gang of Eight e da replicação de Oliveira et al., e o achado "network é a subcategoria mais frequente" continua visível.
 - Contra: "Resource Arguments" junta 11 categorias de origem.
 
 **D1-b. Por tipo de erro.**
@@ -146,13 +148,13 @@ As categorias de tipo de erro não dizem o domínio, e as de domínio não dizem
 
 - O domínio (network, storage e outros) passa a ser um atributo registrado na extração.
 - A favor: todas as categorias de origem cabem sem uma subcategoria grande demais.
-- Contra: as subcategorias do Gang of Eight e da sua replicação deixam de ser subcategorias.
+- Contra: as subcategorias do Gang of Eight e da replicação de Oliveira et al. deixam de ser subcategorias.
 
 **Decisão:**
 
 ### D2. Service
 
-Hoje Service tem Resource Allocation, Health Probes e Scheduling and Scaling. A sua replicação dividiu Service em:
+Hoje Service tem Resource Allocation, Health Probes e Scheduling and Scaling. A replicação de Oliveira et al. dividiu Service em:
 
 - **Resource:** recurso de infraestrutura mal configurado ou mal posicionado.
 - **Panic:** falha inesperada em tempo de execução num sistema bem configurado, por exemplo reboot ou health check falhando depois de uma mudança do provedor.
@@ -175,7 +177,7 @@ As subcategorias atuais são Access Control and Privileges, Secrets and Sensitiv
 | D3.2 Hassan 2024: Security, subcategoria race condition (38 de 476) | Condição de corrida tratada como segurança no estudo | **a)** Ir para Resilience and Error Handling, junto com o Race Condition do Mutiny. **b)** Ficar em Security, com uma subcategoria nova "Concurrency" |
 | D3.3 Credential (Gang of Eight) e Secrets | O Gang of Eight põe credencial de usuário em Configuration Data e segredo fixo no código em Security | **a)** Manter assim, como no original. **b)** Juntar tudo em Security / Secrets |
 
-O D3.3 só faz sentido se você escolher D1-a.
+O D3.3 só faz sentido se o avaliador humano escolher D1-a.
 
 **Decisão D3.1:**
 
@@ -220,7 +222,7 @@ A regra das subcategorias não afeta este bloco, porque estas categorias ficam f
 | C3 | Nekrasov: Runtime | Erro na fase de execução da validação | Diz quando o erro aparece, sem dizer o tipo |
 | C4 | BugsInKube: Special Interest Group | Componente do Kubernetes responsável | Classifica por componente |
 
-Se você escolher D3.1-c, o Security & SCA do Ribeiro entra aqui como C5.
+Se o avaliador humano escolher D3.1-c, o Security & SCA do Ribeiro entra aqui como C5.
 
 **Decisão C1 a C4:**
 

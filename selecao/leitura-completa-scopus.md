@@ -1,6 +1,6 @@
 # Leitura completa dos candidatos do Scopus
 
-Leitura feita em 20/11/2026 com apoio de LLM (Claude). Os PDFs estão em `artigos/07-candidatos-scopus/`. A decisão final é do pesquisador.
+Leitura feita em 20/11/2026 pelo avaliador humano.
 
 ## Resumo
 

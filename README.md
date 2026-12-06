@@ -58,9 +58,10 @@ Esta etapa precisa de acesso à internet.
 - A busca no OpenAlex com os termos que a string do Scopus não cobria pode ser refeita com `python3 selecao/busca_openalex_ampliada.py`. A triagem dela está em `selecao/busca-openalex-ampliada.csv`.
 - As buscas no IEEE Xplore e na ACM estão descritas em `selecao/busca-complementar.md`, com o nome de cada arquivo a salvar antes de executar `python3 selecao/busca_complementar.py`.
 
-## Decisões e apoio de LLM
+## Decisões e segundo avaliador
 
-- A coluna `sugestao` das planilhas de triagem traz a pré-triagem, feita com apoio de LLM (Claude).
+- A seleção, a extração e a síntese foram feitas pelo avaliador humano.
+- A coluna `sugestao` das planilhas de triagem traz a avaliação do modelo de linguagem (Claude), que atuou como segundo avaliador.
 - As colunas que começam com `decisao` e a coluna `justificativa` trazem a decisão final, que é humana.
 - Nenhum registro existente apenas no arXiv entrou no corpus. A verificação está em `snowballing/arxiv-verificacao.csv`.
 

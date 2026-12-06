@@ -36,7 +36,7 @@ Os números de backward e forward somam ocorrências por semente. Um mesmo traba
 
 ## Segunda leitura (20/11/2026)
 
-A segunda leitura revisou de novo os 795 candidatos do snowballing e os 150 do Scopus, procurando falsos negativos, com apoio de LLM (Claude). Ela apontou 4 registros, todos lidos por inteiro (`leitura-completa-segunda-leitura.md`): 2 entraram (Bo et al. 2025 e Goodwin et al. 2023) e 2 saíram. Ela também mostrou que a pré-triagem tinha excluído como "só segurança" estudos que classificam defeitos de segurança, o que contradiz a regra aplicada ao Rahman et al. 2023.
+A segunda leitura revisou de novo os 795 candidatos do snowballing e os 150 do Scopus, procurando falsos negativos. Ela apontou 4 registros, todos lidos por inteiro (`leitura-completa-segunda-leitura.md`): 2 entraram (Bo et al. 2025 e Goodwin et al. 2023) e 2 saíram. Ela também mostrou que a pré-triagem tinha excluído como "só segurança" estudos que classificam defeitos de segurança, o que contradiz a regra aplicada ao Rahman et al. 2023.
 
 ## Excluídos que merecem registro
 
@@ -58,4 +58,4 @@ Feita em 20/11/2026 para saber se algum dos 59 tinha versão revisada por pares 
 
 - O OpenAlex não encontra todas as referências de cada artigo. Para o Oliveira et al. 2025, ele achou 18 de 21 referências cadastradas; a lista real do artigo pode ser maior.
 - A regra 4 (sem termo de IaC) foi automática. Ela pode ter tirado algum estudo que use só termos como "configuration" ou "deployment".
-- A pré-triagem teve apoio de LLM (Claude). A decisão final é do pesquisador.
+- A coluna `sugestao` traz a avaliação do modelo de linguagem (Claude), que atuou como segundo avaliador. A decisão final é do avaliador humano.

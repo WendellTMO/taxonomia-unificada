@@ -36,7 +36,7 @@ Uma categoria do Gang of Eight ganha subcategoria quando pelo menos dois estudos
 
 ## 5a. Subcategorias cobrem tudo
 
-Regra acrescentada na revisão com o pesquisador (20/11/2026). Quando uma categoria unificada tem subcategorias, todo destino nela cai em pelo menos uma subcategoria; nenhum defeito fica só na categoria de cima. `sintese.py` verifica isso.
+Regra acrescentada na revisão do mapeamento (20/11/2026). Quando uma categoria unificada tem subcategorias, todo destino nela cai em pelo menos uma subcategoria; nenhum defeito fica só na categoria de cima. `sintese.py` verifica isso.
 
 - Configuration Data se divide por domínio (o que está sendo configurado), seguindo o Gang of Eight e a replicação. Os argumentos do próprio recurso de IaC formam a subcategoria Resource Arguments.
 - Idempotency mantém o nome do Gang of Eight e ganha uma definição ampliada, que cobre a reconciliação de estado. A idempotência estrita vira a subcategoria Non-idempotence.
@@ -52,4 +52,4 @@ Uma categoria de origem pode ir para mais de uma categoria unificada quando o pr
 
 ## 7. Conflito de interesse
 
-O autor da revisão é autor de um dos estudos que usam o Gang of Eight como base (Oliveira et al., 2025). As regras acima foram escritas antes do mapeamento, exceto a regra 5a, acrescentada na revisão com o pesquisador. A proporção da regra 6 mostra o quanto a base serviu, e a comparação com as 9 categorias de El Hayani et al. (2027) dá um segundo enquadramento independente.
+O autor da revisão é autor de um dos estudos que usam o Gang of Eight como base (Oliveira et al., 2025). As regras acima foram escritas antes do mapeamento, exceto a regra 5a, acrescentada na revisão do mapeamento. A proporção da regra 6 mostra o quanto a base serviu, e a comparação com as 9 categorias de El Hayani et al. (2027) dá um segundo enquadramento independente.

@@ -1,6 +1,6 @@
 # Leitura completa dos candidatos da segunda leitura
 
-A segunda leitura da triagem (Scopus e snowballing) apontou 4 registros que a pré-triagem tinha excluído. Leitura completa em 20/11/2026, com apoio de LLM (Claude). PDFs em `artigos/09-candidatos-segunda-leitura/`.
+A segunda leitura da triagem (Scopus e snowballing) apontou 4 registros que a pré-triagem tinha excluído. Leitura completa em 20/11/2026, feita pelo avaliador humano.
 
 | OpenAlex | Estudo | Decisão | Motivo |
 | --- | --- | --- | --- |

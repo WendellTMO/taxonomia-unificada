@@ -25,4 +25,4 @@
 
 A busca complementar não trouxe estudo novo. Isso reduz a ameaça de cobertura de uma busca numa base só. Os 10 estudos do corpus que nenhuma das três bases recupera vieram do corpus inicial e do snowballing, o que confirma o papel do snowballing como fonte principal.
 
-A pré-triagem teve apoio de LLM (Claude). A decisão final é do pesquisador.
+A coluna `sugestao` traz a avaliação do modelo de linguagem (Claude), que atuou como segundo avaliador. A decisão final é do avaliador humano.
