@@ -49,7 +49,7 @@ Decisões confirmadas pelo pesquisador em 20/11/2026. Total: 20 estudos.
 
 ## Ressalvas que vão para o artigo
 
-- S014: extração feita pelos slides e pelo resumo; o texto completo não foi obtido.
+- S014: a taxonomia é construída a partir da documentação do Ansible.
 - S134: a classificação é por componente e diz pouco sobre o tipo do defeito.
 - KubeChecker: a base vem sobretudo da documentação.
 - Knative: as categorias misturam princípio violado, componente e causa raiz.
