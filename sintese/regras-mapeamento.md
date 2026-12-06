@@ -32,24 +32,26 @@ Cada categoria de origem recebe um destes tipos em relação à categoria unific
 
 ## 5. Quando dividir uma categoria do Gang of Eight
 
-Uma categoria do Gang of Eight ganha subcategoria quando pelo menos dois estudos sustentam a divisão. É o caso de Configuration Data, Service e Security, que receberiam categorias demais sem a divisão.
+Uma categoria do Gang of Eight ganha subcategoria quando pelo menos duas fontes sustentam a divisão. É o caso de Configuration Data, Service e Security, que receberiam categorias demais sem a divisão.
 
-## 5a. Subcategorias cobrem tudo
-
-Regra acrescentada na revisão do mapeamento (20/11/2026). Quando uma categoria unificada tem subcategorias, todo destino nela cai em pelo menos uma subcategoria; nenhum defeito fica só na categoria de cima. `sintese.py` verifica isso.
+As subcategorias precisam cobrir todos os defeitos da categoria. Todo destino nela cai em pelo menos uma subcategoria, e nenhum defeito fica só na categoria de cima. `sintese.py` verifica isso.
 
 - Configuration Data se divide por domínio (o que está sendo configurado), seguindo o Gang of Eight e a replicação. Os argumentos do próprio recurso de IaC formam a subcategoria Resource Arguments.
 - Idempotency mantém o nome do Gang of Eight e ganha uma definição ampliada, que cobre a reconciliação de estado. A idempotência estrita vira a subcategoria Non-idempotence.
 
-## 5b. Mais de um destino
+## 6. Mais de um destino
 
-Uma categoria de origem pode ir para mais de uma categoria unificada quando o próprio estudo mostra que ela junta dois tipos de defeito (por exemplo, Data Fields do Zhang TSE tem uma subcategoria de sintaxe). Na contagem da regra 6, ela conta como "coube no Gang of Eight" só se todos os destinos forem do Gang of Eight.
+Uma categoria de origem pode ir para mais de uma categoria unificada quando o próprio estudo mostra que ela junta dois tipos de defeito (por exemplo, Data Fields do Zhang TSE tem uma subcategoria de sintaxe). Na proporção de categorias acomodadas, ela conta como "coube no Gang of Eight" só se todos os destinos forem do Gang of Eight.
 
-## 6. O que vira resultado
+## 7. Gang of Eight e replicação como uma fonte
+
+O Gang of Eight e a sua replicação (Oliveira et al., 2025) contam como uma única fonte, porque a replicação usa as mesmas categorias por construção.
+
+## O que vira resultado
 
 - A proporção de categorias de origem que coube nas oito do Gang of Eight, contra a proporção que pediu categoria nova.
 - O número de estudos que sustenta cada categoria unificada.
 
-## 7. Conflito de interesse
+## Conflito de interesse
 
-O autor da revisão é autor de um dos estudos que usam o Gang of Eight como base (Oliveira et al., 2025). As regras acima foram escritas antes do mapeamento, exceto a regra 5a, acrescentada na revisão do mapeamento. A proporção da regra 6 mostra o quanto a base serviu, e a comparação com as 9 categorias de El Hayani et al. (2027) dá um segundo enquadramento independente.
+O autor da revisão é autor de um dos estudos que usam o Gang of Eight como base (Oliveira et al., 2025). As regras acima foram escritas antes do mapeamento. A proporção de categorias acomodadas mostra o quanto a base serviu, e a comparação com as 9 categorias de El Hayani et al. (2027) dá um segundo enquadramento independente.

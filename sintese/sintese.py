@@ -6,7 +6,7 @@ Lê ../extracao/extracao-categorias.csv, ../extracao/extracao-estudos.csv,
 - taxonomia-unificada.csv: uma linha por categoria unificada
 - matriz-categoria-tecnologia.csv e matriz-categoria-nivel.csv: número de estudos
 - matriz-categoria-consequencia.csv: consequências do Zhang et al. 2026 (TSE) somadas por categoria unificada
-e imprime os números da regra 6 de regras-mapeamento.md.
+e imprime os números da seção "O que vira resultado" de regras-mapeamento.md.
 """
 import csv
 import os
