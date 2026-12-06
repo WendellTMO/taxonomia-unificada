@@ -29,29 +29,31 @@ Os arquivos `.csv` abrem em qualquer editor de planilhas. Os arquivos `.md` abre
 
 | No artigo | Arquivo |
 | --- | --- |
-| Buscas no Scopus, no IEEE Xplore e na ACM (Seção 4.2) | `selecao/busca-scopus.md` e `selecao/busca-complementar.md` |
+| Buscas no Scopus, no IEEE Xplore, na ACM e no OpenAlex (Seção 4.2) | `selecao/busca-scopus.md`, `selecao/busca-complementar.md` e `selecao/busca-openalex-ampliada.csv` |
 | Triagem e leitura completa do Scopus (Seção 4.4) | `selecao/planilha-selecao.csv` e `selecao/leitura-completa-scopus.md` |
 | Snowballing e segunda leitura (Seções 4.5 e 4.6) | `snowballing/planilha-snowballing.csv`, `snowballing/registro-snowballing.md` e `snowballing/rodada2/candidatos-rodada2.csv` |
-| Estudos do corpus (Tabela 4) | `extracao/extracao-estudos.csv` |
+| Estudos do corpus (Tabela A1) | `extracao/extracao-estudos.csv` |
 | Categorias extraídas de cada estudo | `extracao/extracao-categorias.csv` |
 | Regras e mapeamento de cada categoria (Seção 4.8) | `sintese/regras-mapeamento.md` e `sintese/mapeamento.csv` |
 | Três rodadas de revisão do mapeamento | `sintese/revisao-mapeamento.md` |
-| Taxonomia unificada (Tabela 5) | `sintese/taxonomia-unificada-v1.md` |
-| Categorias por nível e por tecnologia (Tabelas 6 e 7) | `sintese/matriz-categoria-nivel.csv` e `sintese/matriz-categoria-tecnologia.csv` |
-| Consequências dos defeitos (Tabela 8 e Figura 5) | `sintese/matriz-categoria-consequencia.csv` |
-| Análises de sensibilidade (Seção 5.5 e Tabela 10) | `sintese/sensibilidade.md` |
+| Taxonomia unificada (Tabela 4) | `sintese/taxonomia-unificada-v1.md` |
+| Categorias por nível e por tecnologia (Tabelas 5 e 6 e Figura A1) | `sintese/matriz-categoria-nivel.csv` e `sintese/matriz-categoria-tecnologia.csv` |
+| Consequências dos defeitos (Tabela 7 e Figura A2) | `sintese/matriz-categoria-consequencia.csv` |
+| Análises de sensibilidade (Seção 5.5 e Tabela A3) | `sintese/sensibilidade.md` |
 | Análise crítica (Seção 6.1) | `sintese/analise-critica.md` |
-| Comparação com El Hayani et al. (Seção 6.2) | `sintese/comparacao-el-hayani.md` |
-| Figuras 1 a 5 | `figuras/` |
+| Pontuação de qualidade (Seção 6.1 e Tabela A4) | `sintese/qualidade.py` e `sintese/qualidade.csv` |
+| Concordância da triagem (Seção 4) | `selecao/concordancia.py`, `selecao/concordancia-amostra.csv` e `selecao/concordancia-chave.csv` |
+| Comparação com El Hayani et al. (Seção 6.2 e Tabela A5) | `sintese/comparacao-el-hayani.md` |
+| Figuras 1, 2, A1 e A2 | `figuras/`, com o número da figura no nome de cada arquivo |
 | Os 20 estudos com DOI e todas as referências do artigo | `referencias.md` |
 
-Os estudos aparecem nas planilhas pelos identificadores C01 a C20. A tabela no início de `referencias.md` liga cada identificador ao estudo e ao seu DOI.
+Os estudos aparecem nas planilhas por identificadores: C01 a C11 para o corpus inicial, S para os registros do Scopus e W para os registros do OpenAlex. A tabela no início de `referencias.md` liga cada identificador ao estudo e ao seu DOI.
 
 ## Repetição da coleta (opcional)
 
 Esta etapa precisa de acesso à internet.
 
-- O snowballing pode ser refeito com `python3 snowballing/snowballing_openalex.py`, seguido de `python3 snowballing/triagem_snowballing.py`. Como o OpenAlex é atualizado continuamente, uma coleta nova pode trazer registros diferentes. As respostas usadas na revisão, coletadas em 20/11/2026, estão em `snowballing/brutos/`. A segunda rodada, coletada em 05/12/2026 a partir dos 5 estudos incluídos depois da primeira, pode ser refeita com `python3 snowballing/snowballing_rodada2.py` e tem as respostas em `snowballing/rodada2/brutos/`.
+- O snowballing pode ser refeito com `python3 snowballing/snowballing_openalex.py`, seguido de `python3 snowballing/triagem_snowballing.py`. Como o OpenAlex é atualizado continuamente, uma coleta nova pode trazer registros diferentes. As respostas usadas na revisão, coletadas em 20/11/2026, estão em `snowballing/brutos/`. A segunda rodada, coletada em 21/11/2026 a partir dos 5 estudos incluídos depois da primeira, pode ser refeita com `python3 snowballing/snowballing_rodada2.py` e tem as respostas em `snowballing/rodada2/brutos/`.
 - A planilha do Scopus pode ser refeita com uma exportação nova, com a coluna Abstract, e `python3 selecao/montar_planilha.py <exportacao.csv>`. A string de busca está em `selecao/busca-scopus.md`.
 - A busca no OpenAlex com os termos que a string do Scopus não cobria pode ser refeita com `python3 selecao/busca_openalex_ampliada.py`. A triagem dela está em `selecao/busca-openalex-ampliada.csv`.
 - As buscas no IEEE Xplore e na ACM estão descritas em `selecao/busca-complementar.md`, com o nome de cada arquivo a salvar antes de executar `python3 selecao/busca_complementar.py`.

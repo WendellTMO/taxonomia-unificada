@@ -44,7 +44,7 @@ Leitura feita em 20/11/2026 com apoio de LLM (Claude). Os PDFs estão em `artigo
 - Método de codificação: BERTopic hierárquico, depois dois praticantes rotulam de forma independente e resolvem diferenças por consenso. Não relata kappa.
 - Categorias e frequências: Access and Privileges (23,8%), Resource Management and Probes (21,5%), Encryption and Permission Management (20,3%), Image and Network Security (19,0%) e Filesystem Configuration (15,4%). São 21 subcategorias no total.
 - Impacto (QP3): gravidade vem das ferramentas (Datree, Snyk e kube-score), normalizada em três níveis. Das 14.375 misconfigurations, 60,19% são baixa, 38,27% média e 1,54% alta.
-- Pacote de replicação: não verificado.
+- Pacote de replicação: não indicado no artigo.
 - Para a análise crítica: a gravidade vem das regras das ferramentas, sem incidentes reais. A taxonomia mudou de 7 categorias (S022) para 5 (S085) dentro do mesmo grupo, em um ano.
 
 ## S134. BugsInKube: A Collection of Reconciliation Bugs

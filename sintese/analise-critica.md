@@ -14,7 +14,7 @@ Base: os 20 estudos do corpus final (`tabela-comparativa.md`) e o mapeamento (`m
 
 | Fonte | Estudos |
 | --- | --- |
-| Commits ou issues de projetos abertos | 10 (C01, C02, C03, C04, C05, C06, C11, S134, Xu, Knative) |
+| Commits ou issues de projetos abertos | 11 (C01, C02, C03, C04, C05, C06, C11, S134, Xu, Knative, Sun 2025) |
 | Saída de LLM | 3 (C08, C09, Hassan 2026) |
 | Documentação das ferramentas | 2 (S014, Sun 2025) |
 | Manifestos analisados estaticamente | 1 (C10) |
@@ -22,6 +22,8 @@ Base: os 20 estudos do corpus final (`tabela-comparativa.md`) e o mapeamento (`m
 | Execução de scripts | 1 (C07) |
 | Incidentes publicados por empresas | 1 (S009) |
 | Bases de vulnerabilidades (CVE) | 1 (Bo et al. 2025) |
+
+Um estudo pode pertencer a mais de um grupo. Sun et al. 2025 combinam documentação e issues e aparecem nos dois grupos.
 
 - Só 2 estudos usam dados de empresas: o Oliveira et al. 2025 (VTEX e Nubank) e o Sun et al. 2025 (tickets da Huawei Cloud).
 - Dois estudos constroem a taxonomia a partir da documentação, sem observar defeitos reais: o Nasiri et al. 2025 e, em boa parte, o Sun et al. 2025.

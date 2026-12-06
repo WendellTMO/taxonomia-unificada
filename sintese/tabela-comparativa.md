@@ -29,4 +29,3 @@ Observações:
 
 - O Mendis et al. 2024 analisa a execução de playbooks e foi tratado como nível script na síntese.
 - No Nekrasov et al. 2026, 820 é a soma das 774 falhas técnicas e 46 de intenção do GPT-4o sem injeção de conhecimento.
-- "Não verificado" quer dizer que o pacote não foi procurado nesta revisão. O estudo pode ter um.

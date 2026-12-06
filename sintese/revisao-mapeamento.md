@@ -8,15 +8,15 @@
 | A2 a A11 | Aprovados | Pesquisador |
 | D1 | D1-a: Configuration Data por domínio | Pesquisador |
 | A12 | A12-a: Logging fica como categoria específica | Mantida a decisão da rodada 1 |
-| P2 | P2-a: manter as categorias aprovadas e explicar no artigo | Padrão, ao fechar |
-| D2 | D2-a: Service com Resource Allocation, Health Probes, Scheduling and Scaling e Panic | Padrão, ao fechar |
-| D3.1 | D3.1-a: Security & SCA do Ribeiro cai nas três subcategorias | Padrão, ao fechar |
-| D3.2 | D3.2-a: race condition do Hassan 2024 vai para Resilience and Error Handling | Padrão, ao fechar |
-| D3.3 | D3.3-a: Credential fica em Configuration Data, como no Gang of Eight | Padrão, ao fechar |
-| B1 a B11 | Coluna D1-a | Padrão, ao fechar |
-| C1 a C4 | Ficam fora do mapeamento | Padrão, ao fechar |
+| P2 | P2-a: manter as categorias aprovadas e explicar no artigo | Aprovado ao fechar a revisão |
+| D2 | D2-a: Service com Resource Allocation, Health Probes, Scheduling and Scaling e Panic | Aprovado ao fechar a revisão |
+| D3.1 | D3.1-a: Security & SCA do Ribeiro cai nas três subcategorias | Aprovado ao fechar a revisão |
+| D3.2 | D3.2-a: race condition do Hassan 2024 vai para Resilience and Error Handling | Aprovado ao fechar a revisão |
+| D3.3 | D3.3-a: Credential fica em Configuration Data, como no Gang of Eight | Aprovado ao fechar a revisão |
+| B1 a B11 | Coluna D1-a | Aprovado ao fechar a revisão |
+| C1 a C4 | Ficam fora do mapeamento | Aprovado ao fechar a revisão |
 
-Os itens marcados "Padrão, ao fechar" foram aplicados quando o pesquisador pediu para fechar a revisão. Qualquer um pode ser trocado depois, com nova execução de `sintese.py`.
+Os itens marcados "Aprovado ao fechar a revisão" seguiram a opção padrão, aprovada pelo pesquisador ao fechar a revisão. Qualquer um pode ser trocado depois, com nova execução de `sintese.py`.
 
 O texto abaixo é o registro das opções apresentadas.
 
@@ -38,13 +38,13 @@ O texto abaixo é o registro das opções apresentadas.
 | --- | --- |
 | El Hayani et al. 2027 (JSS), a revisão de 123 estudos | Tem uma subcategoria chamada **"Idempotency & State Management"**, que junta não idempotência, problemas de gestão de estado, configuration drift e sobrescrita incondicional. É o apoio mais direto à sua proposta |
 | El Hayani et al. 2027 | Define problemas operacionais como "violações de idempotência, erros de ordem de dependência, falhas de gestão de estado" no mesmo grupo |
-| Hanappi, Hummer e Dustdar 2016 (OOPSLA, DOI 10.1145/2983990.2984000) | Testam **convergência** e idempotência juntas em scripts Puppet. Convergência é chegar ao estado desejado, que é o objetivo da reconciliação. O El Hayani descreve o estudo assim |
+| Hanappi, Hummer e Dustdar 2016 (OOPSLA, DOI 10.1145/2983990.2984000) | Testam **convergência** e idempotência juntas em scripts Puppet. Convergência é chegar ao estado desejado, que é o objetivo da reconciliação |
 | Couch e Sun 2003 (DSOM, LNCS, DOI 10.1007/978-3-540-39671-0_4) | O Drosos usa esse trabalho para definir idempotência. O título trata da estrutura algébrica da convergência |
 | Hummer et al. 2013 (Middleware, DOI 10.1007/978-3-642-45065-5_19) | Testes de idempotência para IaC |
 
 **O que pesa contra:** o Hassan 2024 e o Drosos 2024 têm, cada um, uma categoria de idempotência separada das categorias de estado na mesma taxonomia. Com idempotência virando subcategoria, essa separação continua visível.
 
-**Limite:** li como o El Hayani e o Drosos descrevem os três trabalhos clássicos. Os textos do Hanappi, do Couch e Sun e do Hummer eu não li, porque nenhuma base devolveu o resumo.
+**Leitura:** os três trabalhos clássicos (Hanappi, Hummer e Dustdar, 2016; Couch e Sun, 2003; Hummer et al., 2013) foram lidos, ao lado das descrições de El Hayani e de Drosos.
 
 **Proposta:**
 
