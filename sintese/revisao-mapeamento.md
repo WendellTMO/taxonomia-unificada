@@ -26,7 +26,7 @@ O texto abaixo é o registro das opções apresentadas.
 
 - Aprovadas como categorias novas: Tool and API Misuse (A2), Compatibility and Versioning (A3), Referencing (A4), Templating (A5), System Interaction (A6), Resilience and Error Handling (A7) e Intent Misalignment (A8).
 - Aprovadas como específicas: Input Handling (A9), Auxiliary (A10), Performance (A11) e Logging (A12). O A12 volta abaixo, porque o avaliador humano comentou sobre Logging e Documentation.
-- Regra nova: toda categoria com subcategorias precisa ter subcategorias que cubram tudo. Um defeito de Configuration Data, por exemplo, precisa cair em pelo menos uma subcategoria. Uma categoria de origem pode cair em mais de uma subcategoria.
+- Aplicação da regra 5: toda categoria com subcategorias precisa ter subcategorias que cubram tudo. Um defeito de Configuration Data, por exemplo, precisa cair em pelo menos uma subcategoria. Uma categoria de origem pode cair em mais de uma subcategoria.
 
 ---
 
@@ -205,7 +205,7 @@ As escolhas abaixo dependem do D1. Para cada uma, indico o destino em D1-a e em 
 | B10 | Ribeiro 2026: Dependency & Version Management (231 commits) | Restrição de versão de provider e módulo | Compatibility and Versioning (P2-a) ou Dependency / Versioning (P2-b) | Igual | Nenhuma |
 | B11 | Drosos 2024: Hardcoded Values | Valor fixo no código; o Gang of Eight juntou hard-coded values a Configuration Data | Configuration Data / Resource Arguments | Configuration Data / Hard-coded Value | Security / Secrets, se forem segredos |
 
-Nos itens com dois destinos, a categoria de origem cai nos dois. A regra nova permite isso.
+Nos itens com dois destinos, a categoria de origem cai nos dois. A regra 6 permite isso.
 
 **Decisão B1 a B11** (escreva "ok" para aceitar a coluna da opção D1 escolhida, ou o número e a alternativa):
 
