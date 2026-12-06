@@ -31,6 +31,8 @@ Os identificadores C01 a C20 são os usados nas planilhas do pacote.
 
 AMPATZOGLOU, A. et al. Identifying, categorizing and mitigating threats to validity in software engineering secondary studies. **Information and Software Technology**, v. 106, p. 201-230, 2019. DOI [10.1016/j.infsof.2018.10.006](https://doi.org/10.1016/j.infsof.2018.10.006).
 
+BALTES, S. et al. Guidelines for empirical studies in software engineering involving large language models. **Empirical Software Engineering**, v. 32, n. 2, art. 64, 2026. DOI [10.1007/s10664-026-10922-3](https://doi.org/10.1007/s10664-026-10922-3).
+
 BARLETTA, M. et al. Mutiny! How does Kubernetes fail, and what can we do about it? In: IEEE/IFIP INTERNATIONAL CONFERENCE ON DEPENDABLE SYSTEMS AND NETWORKS (DSN), 54., 2024. p. 1-14. DOI [10.1109/DSN58291.2024.00016](https://doi.org/10.1109/DSN58291.2024.00016).
 
 BO, D. et al. Understanding resource injection vulnerabilities in Kubernetes ecosystems. In: IEEE/ACM INTERNATIONAL CONFERENCE ON AUTOMATED SOFTWARE ENGINEERING (ASE), 40., 2025. p. 2682-2694. DOI [10.1109/ASE63991.2025.00220](https://doi.org/10.1109/ASE63991.2025.00220).
@@ -45,9 +47,13 @@ DROSOS, G.-P. et al. When your infrastructure is a buggy program: understanding 
 
 EL HAYANI, H. et al. Quality assurance in infrastructure as code: issues, approaches, and open challenges. **Journal of Systems and Software**, v. 244, art. 113080, fev. 2027. Publicado on-line em 2026. DOI [10.1016/j.jss.2026.113080](https://doi.org/10.1016/j.jss.2026.113080).
 
+FELIZARDO, K. R. et al. ChatGPT application in systematic literature reviews in software engineering: an evaluation of its accuracy to support the selection activity. In: ACM/IEEE INTERNATIONAL SYMPOSIUM ON EMPIRICAL SOFTWARE ENGINEERING AND MEASUREMENT (ESEM), 18., 2024. p. 25-36. DOI [10.1145/3674805.3686666](https://doi.org/10.1145/3674805.3686666).
+
 GHORAB, M. A.; ABDELLATIF, A.; SAIED, M. A. Kubernetes misconfigurations in the wild: taxonomy, evolution, and automated repair with large language models. In: ACM INTERNATIONAL CONFERENCE ON AI-POWERED SOFTWARE (AIware), 3., 2026. p. 178-187. DOI [10.1145/3805760.3814908](https://doi.org/10.1145/3805760.3814908).
 
 GOODWIN, T.; QUINN, A.; KUPER, L. What goes wrong in serverless runtimes? A survey of bugs in Knative Serving. In: WORKSHOP ON SERVERLESS SYSTEMS, APPLICATIONS AND METHODOLOGIES (SESAME), 1., 2023. p. 12-18. DOI [10.1145/3592533.3592806](https://doi.org/10.1145/3592533.3592806).
+
+GUERRIERO, M. et al. Adoption, support, and challenges of infrastructure-as-code: insights from industry. In: IEEE INTERNATIONAL CONFERENCE ON SOFTWARE MAINTENANCE AND EVOLUTION (ICSME), 35., 2019. p. 580-589. DOI [10.1109/ICSME.2019.00092](https://doi.org/10.1109/ICSME.2019.00092).
 
 HANAPPI, O.; HUMMER, W.; DUSTDAR, S. Asserting reliable convergence for configuration management scripts. In: ACM SIGPLAN INTERNATIONAL CONFERENCE ON OBJECT-ORIENTED PROGRAMMING, SYSTEMS, LANGUAGES, AND APPLICATIONS (OOPSLA), 2016. p. 328-343. DOI [10.1145/2983990.2984000](https://doi.org/10.1145/2983990.2984000).
 

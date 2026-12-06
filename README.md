@@ -31,7 +31,7 @@ Os arquivos `.csv` abrem em qualquer editor de planilhas. Os arquivos `.md` abre
 | --- | --- |
 | Buscas no Scopus, no IEEE Xplore e na ACM (Seção 4.2) | `selecao/busca-scopus.md` e `selecao/busca-complementar.md` |
 | Triagem e leitura completa do Scopus (Seção 4.4) | `selecao/planilha-selecao.csv` e `selecao/leitura-completa-scopus.md` |
-| Snowballing e segunda leitura (Seções 4.5 e 4.6) | `snowballing/planilha-snowballing.csv` e `snowballing/registro-snowballing.md` |
+| Snowballing e segunda leitura (Seções 4.5 e 4.6) | `snowballing/planilha-snowballing.csv`, `snowballing/registro-snowballing.md` e `snowballing/rodada2/candidatos-rodada2.csv` |
 | Estudos do corpus (Tabela 4) | `extracao/extracao-estudos.csv` |
 | Categorias extraídas de cada estudo | `extracao/extracao-categorias.csv` |
 | Regras e mapeamento de cada categoria (Seção 4.8) | `sintese/regras-mapeamento.md` e `sintese/mapeamento.csv` |
@@ -51,14 +51,15 @@ Os estudos aparecem nas planilhas pelos identificadores C01 a C20. A tabela no i
 
 Esta etapa precisa de acesso à internet.
 
-- O snowballing pode ser refeito com `python3 snowballing/snowballing_openalex.py`, seguido de `python3 snowballing/triagem_snowballing.py`. Como o OpenAlex é atualizado continuamente, uma coleta nova pode trazer registros diferentes. As respostas usadas na revisão, coletadas em 20/11/2026, estão em `snowballing/brutos/`.
+- O snowballing pode ser refeito com `python3 snowballing/snowballing_openalex.py`, seguido de `python3 snowballing/triagem_snowballing.py`. Como o OpenAlex é atualizado continuamente, uma coleta nova pode trazer registros diferentes. As respostas usadas na revisão, coletadas em 20/11/2026, estão em `snowballing/brutos/`. A segunda rodada, coletada em 05/12/2026 a partir dos 5 estudos incluídos depois da primeira, pode ser refeita com `python3 snowballing/snowballing_rodada2.py` e tem as respostas em `snowballing/rodada2/brutos/`.
 - A planilha do Scopus pode ser refeita com uma exportação nova, com a coluna Abstract, e `python3 selecao/montar_planilha.py <exportacao.csv>`. A string de busca está em `selecao/busca-scopus.md`.
+- A busca no OpenAlex com os termos que a string do Scopus não cobria pode ser refeita com `python3 selecao/busca_openalex_ampliada.py`. A triagem dela está em `selecao/busca-openalex-ampliada.csv`.
 - As buscas no IEEE Xplore e na ACM estão descritas em `selecao/busca-complementar.md`, com o nome de cada arquivo a salvar antes de executar `python3 selecao/busca_complementar.py`.
 
 ## Decisões e apoio de LLM
 
 - A coluna `sugestao` das planilhas de triagem traz a pré-triagem, feita com apoio de LLM (Claude).
-- As colunas que começam com `decisao` e a coluna `justificativa` trazem a decisão do pesquisador.
+- As colunas que começam com `decisao` e a coluna `justificativa` trazem a decisão final, que é humana.
 - Nenhum registro existente apenas no arXiv entrou no corpus. A verificação está em `snowballing/arxiv-verificacao.csv`.
 
 ## Itens não incluídos

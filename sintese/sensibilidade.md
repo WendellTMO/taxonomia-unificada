@@ -68,7 +68,8 @@ Só Data Fields (Configuration Data e Syntax) e Container Provisioning (Configur
 | --- | --- | --- |
 | Corpus completo | 20 | Security (11); Configuration Data (10); Idempotency (8); Syntax (8); Service (7); Dependency (6) |
 | Sem estudos de Kubernetes | 11 | Configuration Data (8); Syntax (7); Dependency (5); Idempotency (5); Security (4); Tool and API Misuse (4) |
-| Sem os sete estudos com Rahman como autor | 13 | Security (7); Configuration Data (6); Idempotency (5); Service (5); Syntax (5); Compatibility and Versioning (3) |
+| Sem os sete estudos com A. Rahman entre os autores | 13 | Security (7); Configuration Data (6); Idempotency (5); Service (5); Syntax (5); Compatibility and Versioning (3) |
 | Sem a linhagem do Gang of Eight | 18 | Security (10); Configuration Data (9); Idempotency (7); Syntax (7); Service (6); Tool and API Misuse (6) |
 | Sem Nasiri et al. (2025) | 19 | Security (11); Configuration Data (9); Idempotency (8); Syntax (8); Service (7); Compatibility and Versioning (5) |
 | Sem os dois estudos baseados em documentação | 18 | Security (10); Configuration Data (9); Idempotency (8); Syntax (8); Service (6); Compatibility and Versioning (5) |
+| Pontuação de qualidade 3 ou mais | 14 | Security (9); Configuration Data (8); Syntax (7); Idempotency (6); Compatibility and Versioning (4); Dependency (4) |

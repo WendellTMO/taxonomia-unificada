@@ -45,7 +45,7 @@ Base: os 20 estudos do corpus final (`tabela-comparativa.md`) e o mapeamento (`m
 - 9 estudos não têm nenhuma validação externa da taxonomia: C07, C08, C11, S014, S085, Xu, Hassan 2026, Bo et al. 2025 e Knative.
 - Só o Gang of Eight passou por survey com praticantes (66 respostas, taxa de 8.8%).
 - O Gang of Eight é a única taxonomia replicada (Oliveira et al. 2025). Nenhuma das outras 18 foi replicada.
-- 12 estudos publicam pacote de replicação. Nos outros 8, o pacote não foi verificado nesta revisão.
+- 16 estudos indicam pacote de replicação no próprio artigo. Os outros 4 não indicam (Mendis et al., Ghorab et al. e Sun et al.) ou não puderam ser conferidos (Nasiri et al.).
 
 ## 5. Nomes diferentes para a mesma coisa
 

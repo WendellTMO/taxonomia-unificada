@@ -8,6 +8,7 @@ Lê mapeamento.csv e ../extracao/c03-consequencias.csv e gera sensibilidade.md c
 4. Recorrência por grupo de pesquisa.
 5. Categorias mais recorrentes em subconjuntos do corpus.
 """
+import csv
 import os
 
 from sintese import EXTRACAO, GANG_OF_EIGHT, LINHAGEM, NIVEL, PASTA, TECNOLOGIA, ler
@@ -178,13 +179,21 @@ def main():
     for estudo, grupo in GRUPO.items():
         if grupo == "Rahman":
             rahman.add(estudo)
+    # Estudos com pontuação de qualidade 3 ou mais (sintese/qualidade.csv, gerado por qualidade.py).
+    qualidade_alta = set()
+    with open(os.path.join(PASTA, "qualidade.csv"), encoding="utf-8") as arquivo:
+        for linha in csv.DictReader(arquivo):
+            if float(linha["total"]) >= 3:
+                qualidade_alta.add(linha["estudo_id"])
+    assert qualidade_alta <= todos, "ids da pontuação de qualidade fora do corpus"
     subconjuntos = [
         ("Corpus completo", todos),
         ("Sem estudos de Kubernetes", todos - kubernetes),
-        ("Sem os sete estudos com Rahman como autor", todos - rahman),
+        ("Sem os sete estudos com A. Rahman entre os autores", todos - rahman),
         ("Sem a linhagem do Gang of Eight", todos - set(SEM_LINHAGEM)),
         ("Sem Nasiri et al. (2025)", todos - {NASIRI}),
         ("Sem os dois estudos baseados em documentação", todos - {NASIRI, SUN}),
+        ("Pontuação de qualidade 3 ou mais", qualidade_alta),
     ]
     linhas_md += ["", "## 5. Categorias mais recorrentes em subconjuntos do corpus", "",
                   "| Subconjunto | Estudos | Seis categorias com mais fontes |", "| --- | --- | --- |"]

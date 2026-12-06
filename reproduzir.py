@@ -15,6 +15,7 @@ PASTA = os.path.dirname(os.path.abspath(__file__))
 # (script, o que ele refaz, arquivo onde a saída fica guardada ou None)
 SCRIPTS = [
     ("sintese/sintese.py", "taxonomia unificada e matrizes", None),
+    ("sintese/qualidade.py", "pontuação de qualidade dos estudos", None),
     ("sintese/sensibilidade.py", "análises de sensibilidade", None),
     ("figuras/gerar_linhas_figuras.py", "dados das Figuras 2, 4 e 5", "figuras/dados-das-figuras.txt"),
 ]

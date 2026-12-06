@@ -1,0 +1,21 @@
+estudo_id,referencia,avaliadores,concordancia,validacao,pacote,dados,total
+C01,Rahman et al. (2020),1,1,1,1,1,5
+C02,Oliveira et al. (2025),1,1,0.5,1,1,4.5
+C03,Zhang et al. (2026),1,1,1,1,1,5
+C04,Drosos et al. (2024),1,0.5,1,1,1,4.5
+C05,Ribeiro e Neves (2026),0,0,1,1,1,3
+C06,Hassan et al. (2024),1,1,1,1,1,5
+C07,Mendis et al. (2024),0,0,0,0,1,1
+C08,Nekrasov et al. (2026),1,0.5,0,1,1,3.5
+C09,Zhang et al. (2026),0,0,1,1,1,3
+C10,Rahman et al. (2023),1,1,1,1,1,5
+C11,Hassan e Rahman (2022),1,1,0,1,1,4
+S009,Barletta et al. (2024),0,0,1,1,1,3
+S014,Nasiri et al. (2025),0,0,0,0,0.5,0.5
+S085,Ghorab et al. (2026),1,0.5,0,0,1,2.5
+S134,Mahathevan et al. (2024),0,0,1,1,1,3
+W4402442668,Xu et al. (2024),1,0.5,0,1,1,3.5
+W4415035879,Hassan et al. (2026),0,0,0,1,1,2
+W4412129645,Sun et al. (2025),0,0,1,0,0.5,1.5
+W7125925649,Bo et al. (2025),1,0.5,0,1,1,3.5
+W4368408077,"Goodwin, Quinn e Kuper (2023)",0,0,0,1,1,2
